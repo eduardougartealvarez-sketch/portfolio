@@ -1,53 +1,39 @@
-# Portfolio Personal — Eduardo Ugarte Álvarez
+# Portfolio — Eduardo Ugarte Álvarez
 
-Sitio web estático y autocontenido en español que presenta el perfil profesional, la experiencia laboral, la formación académica, los proyectos y las competencias técnicas de **Eduardo Ugarte Álvarez** (Graduado en Ingeniería Robótica, estudiante del Máster en Robótica y Automatización en la UPM y Programador de Automatización en BSP Sistemas Europa S.L.).
+Aquí mantengo el código de mi página personal ([`index.html`](index.html)), hecha en un único archivo HTML autocontenido con CSS y JavaScript sin dependencias externas ni frameworks.
 
-## Características principales
+## Qué incluye la página
 
-- **Autocontenido y sin dependencias externas:** Todo el HTML, CSS y JavaScript reside en [`index.html`](index.html), sin peticiones a CDNs, fuentes externas ni frameworks que puedan fallar con el tiempo.
-- **Diseño oscuro y responsive:** Adaptado a escritorio, tableta y móvil, con navegación fija, menú móvil accesible, filtro interactivo de proyectos y copia rápida de correo electrónico.
-- **Privacidad:** El portfolio omite deliberadamente el número de teléfono personal y solo expone el correo electrónico y el perfil de LinkedIn.
+- **Sobre mí:** Presentación breve de mi trayectoria entre Ampuero (Cantabria) y Madrid, combinando el Máster en Robótica y Automatización en la UPM con mis prácticas actuales en Siemens Digital Industries y mi etapa previa en BSP Sistemas Europa.
+- **Experiencia:**
+  - **Siemens Digital Industries (desde el 3 de noviembre de 2026):** Prácticas en automatización industrial / Industria 4.0 (gestión vía Talentoteca / FUE), tras ganar el hackathon *Hack the Factory* en septiembre de 2026 y completar la formación oficial **SITRAIN TIA Portal Programación 1 (TIA-PRO1)** con certificado en noviembre de 2026.
+  - **BSP Sistemas Europa S.L. (2025 – 2026):** Programador de Automatización (robots ABB y Fanuc, PLCs Beckhoff y Siemens, visión artificial en Python con YOLO) y prácticas externas previas en la célula de 10 robots ABB (trayectorias, calibración de sensores de fuerza/TCPs y ajuste PID).
+- **Proyectos y hackathons:**
+  - **IGNIS-SI (NASA Space Apps Challenge Madrid 2026):** Ganadores de Madrid y *Global Nominees* en el reto *Flame in Freefall* (48 h, con Belén Corvillo Guerra, Víctor Gil y Mario Rodríguez Barrera). Gemelo digital 3D de experimentos de combustión en microgravedad (base PSI), simulador 3D en tiempo real, detección de llamas con YOLO/CNN e indexación semántica con VLM y LLM local.
+  - **Hack the Factory (Siemens Industrial Hackathon, 24 sep. 2026, Tres Cantos):** Ganadores en equipo con Víctor Gil y Brais resolviendo retos de *Automation & AI*, *Industrial Edge* e *Industrial Cybersecurity* (6 h).
+  - **Robot Control Using LLMs (TFG · RoViT, Universidad de Alicante):** Control de un dron autónomo en interiores simulados mediante instrucciones en lenguaje natural con arquitectura híbrida VLM + máquina de estados finitos y comparativa de modelos y navegación.
+  - **Proyectos del Máster (UPM):** Robot de rehabilitación de 3 GDL para movimiento de Codman (control robusto y simulación en MuJoCo) y robot de reparto con navegación en el simulador Apolo e IA.
+  - **EINSTUDIO:** Participación en la 5ª edición del *Transnational Project Meeting* en diseño industrial interactivo.
+- **Formación, certificaciones e idiomas:** Máster en Robótica y Automatización (UPM, 2026–Presente), Grado en Ingeniería Robótica (Universidad de Alicante, 2021–2026, nota media 7,45/10), certificado TIA-PRO1 (noviembre 2026), Castellano nativo e Inglés C1 (Cambridge CAE, junio 2026).
+- **Herramientas y contacto:** Stack de programación, robótica/PLCs e IA/visión por computador, junto con correo electrónico, LinkedIn y GitHub público ([`eduardougartealvarez-sketch`](https://github.com/eduardougartealvarez-sketch), donde tengo públicos este repositorio `portfolio` y `datos` en Python).
 
-## Secciones incluidas
+## Privacidad y decisiones técnicas
 
-1. **Hero y perfil profesional:** Resumen de trayectoria, ubicación y áreas técnicas principales.
-2. **Experiencia laboral:** Programador de Automatización y Prácticas Externas en BSP Sistemas Europa S.L.
-3. **Educación:** Máster en Robótica y Automatización (UPM) y Grado en Ingeniería Robótica (Universidad de Alicante).
-4. **Proyectos:**
-   - Robot de rehabilitación de 3 GDL con movimiento de Codman (diseño, control robusto y simulación en MuJoCo).
-   - Robot de reparto con navegación en simulador Apolo e inteligencia artificial.
-   - Proyecto IGNIS-SI (NASA).
-   - Trabajo de Fin de Grado (TFG): Control de UAV (drones) mediante LLM.
-   - EINSTUDIO — 5ª edición del Transnational Project Meeting (diseño industrial interactivo).
-5. **Habilidades técnicas e idiomas:** Software/programación, hardware/control, IA/visión artificial e idiomas (Castellano nativo e Inglés C1).
-6. **Contacto:** Correo electrónico (`eduardougartealvarez@gmail.com`) y enlace a LinkedIn.
+- No publico número de teléfono; los únicos canales visibles son correo electrónico (`eduardougartealvarez@gmail.com`), LinkedIn y GitHub público.
+- Todo el diseño, los estilos y la lógica interactiva (navegación móvil, filtro de proyectos y copia del correo) están dentro de `index.html` para evitar enlaces rotos con el tiempo.
 
-## Previsualización local
+## Previsualización en local
 
-Puedes abrir directamente `index.html` en cualquier navegador web o levantar un servidor local desde este directorio:
+Puedes abrir `index.html` directamente en el navegador o levantar un servidor estático en este directorio:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Después abre `http://localhost:8000` en tu navegador.
+Después abre `http://localhost:8000`.
 
-## Cómo publicar en GitHub Pages
+## Publicación en GitHub Pages
 
-1. Crea un repositorio público en GitHub (por ejemplo, `portfolio` o `<tu-usuario>.github.io`).
-2. Inicializa Git en este directorio y sube los archivos (`index.html` y `README.md`):
-
-   ```bash
-   git init
-   git branch -M main
-   git add index.html README.md
-   git commit -m "Publicar portfolio personal"
-   git remote add origin https://github.com/<tu-usuario>/<tu-repositorio>.git
-   git push -u origin main
-   ```
-
-3. En GitHub, entra en **Settings → Pages**.
-4. En **Build and deployment**, selecciona:
-   - **Source:** `Deploy from a branch`
-   - **Branch:** `main` y carpeta `/ (root)`
-5. Haz clic en **Save**. Pasados unos minutos, tu portfolio estará disponible en `https://<tu-usuario>.github.io/<tu-repositorio>/` (o en `https://<tu-usuario>.github.io/` si el repositorio se llama `<tu-usuario>.github.io`).
+1. Sube `index.html` y `README.md` a la rama `main` de tu repositorio público (`portfolio` o `eduardougartealvarez-sketch.github.io`).
+2. En GitHub, entra en **Settings → Pages**.
+3. En **Build and deployment**, selecciona **Deploy from a branch**, rama `main` y carpeta `/ (root)`, y guarda los cambios.
