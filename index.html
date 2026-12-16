@@ -6,32 +6,59 @@
   <title>Eduardo Ugarte Álvarez — Robótica y Automatización</title>
   <meta name="description" content="Soy Eduardo Ugarte Álvarez, graduado en Ingeniería Robótica, estudiante del Máster en Robótica y Automatización en la UPM y actualmente en prácticas en Siemens Digital Industries tras mi etapa en BSP Sistemas Europa.">
   <meta name="author" content="Eduardo Ugarte Álvarez">
-  <meta name="theme-color" content="#0d1117">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230d1117'/%3E%3Crect x='2' y='2' width='60' height='60' rx='8' fill='none' stroke='%2358a6ff' stroke-opacity='0.5' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='25' fill='%2358a6ff'%3EEU%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#090b0e">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Eduardo Ugarte Álvarez — Robótica y Automatización">
+  <meta property="og:description" content="Graduado en Ingeniería Robótica, Máster en Robótica y Automatización (UPM) y prácticas en Siemens Digital Industries. Robótica industrial, PLCs, visión artificial e IA.">
+  <meta property="og:image" content="assets/nasa-space-apps-2026.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Eduardo Ugarte Álvarez — Robótica y Automatización">
+  <meta name="twitter:description" content="Robótica industrial, automatización, PLCs, visión artificial e IA.">
+  <meta name="twitter:image" content="assets/nasa-space-apps-2026.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23090b0e'/%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='none' stroke='%23e08a3c' stroke-opacity='0.65' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='25' letter-spacing='-1' fill='%23e08a3c'%3EEU%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
   <style>
     :root {
-      --bg-base: #0d1117;
-      --bg-elevated: #121820;
-      --bg-card: #151b23;
-      --bg-card-hover: #1a222d;
-      --border: #26303d;
-      --border-strong: #374557;
-      --text-primary: #e6edf3;
-      --text-secondary: #9aa5b4;
-      --text-muted: #7d8999;
-      --accent: #58a6ff;
-      --accent-soft: rgba(88, 166, 255, 0.12);
-      --accent-green: #3fb950;
-      --accent-green-soft: rgba(63, 185, 80, 0.12);
-      --accent-amber: #d29922;
-      --accent-amber-soft: rgba(210, 153, 34, 0.13);
-      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      --nav-height: 64px;
-      --max-width: 960px;
-      --radius-md: 10px;
-      --radius-sm: 6px;
-      --transition: 160ms ease;
+      --bg-base: #090b0e;
+      --bg-surface: #0f1318;
+      --bg-card: #131820;
+      --bg-card-hover: #181f29;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --border-accent: rgba(224, 138, 60, 0.42);
+      --text-primary: #f1f3f5;
+      --text-secondary: #9ca3af;
+      --text-muted: #6b7280;
+      --accent: #e08a3c;
+      --accent-hover: #f0a35c;
+      --accent-soft: rgba(224, 138, 60, 0.14);
+      --accent-glow: rgba(224, 138, 60, 0.08);
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.12);
+      --emerald-border: rgba(52, 211, 153, 0.32);
+
+      --font-display: "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      --nav-height: 68px;
+      --max-width: 1120px;
+      --section-py: clamp(76px, 9vw, 120px);
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --transition: 220ms var(--ease);
+      --shadow-card: 0 20px 50px -24px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      --shadow-hover: 0 28px 64px -26px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
 
     *, *::before, *::after {
@@ -40,7 +67,10 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: calc(var(--nav-height) + 20px);
+      scroll-padding-top: calc(var(--nav-height) + 24px);
+      color-scheme: dark;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.16) var(--bg-base);
     }
 
     body {
@@ -51,7 +81,72 @@
       color: var(--text-primary);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+      position: relative;
+    }
+
+    ::selection {
+      background: rgba(224, 138, 60, 0.32);
+      color: var(--text-primary);
+    }
+
+    /* Scrollbar fina */
+    ::-webkit-scrollbar {
+      width: 9px;
+      height: 9px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg-base);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      border: 2px solid var(--bg-base);
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(224, 138, 60, 0.5);
+    }
+
+    /* Fondo atmosférico: retícula arquitectónica + resplandor cobre + grano fino */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-image:
+        radial-gradient(ellipse 68% 48% at 86% -4%, rgba(224, 138, 60, 0.095), transparent 68%),
+        radial-gradient(ellipse 52% 40% at 10% 18%, rgba(255, 255, 255, 0.028), transparent 65%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.032) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.032) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.65) 45%, rgba(0, 0, 0, 0.25) 100%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.65) 45%, rgba(0, 0, 0, 0.25) 100%);
+    }
+
+    .ambient-grain {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Barra de progreso de lectura */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      z-index: 200;
+      background: linear-gradient(90deg, var(--accent), var(--accent-hover));
+      pointer-events: none;
+      transition: width 60ms linear;
     }
 
     a {
@@ -60,44 +155,54 @@
 
     :focus-visible {
       outline: 2px solid var(--accent);
-      outline-offset: 2px;
+      outline-offset: 3px;
       border-radius: 4px;
     }
 
     .skip-link {
       position: absolute;
-      top: -100px;
+      top: -120px;
       left: 16px;
-      z-index: 200;
-      padding: 10px 14px;
+      z-index: 300;
+      padding: 10px 16px;
       background: var(--accent);
-      color: #0b1016;
-      font-weight: 700;
+      color: #090b0e;
+      font-weight: 600;
+      font-size: 0.9rem;
       text-decoration: none;
       border-radius: var(--radius-sm);
     }
 
     .skip-link:focus {
-      top: 12px;
+      top: 14px;
     }
 
     .container {
       width: 100%;
       max-width: var(--max-width);
       margin: 0 auto;
-      padding: 0 24px;
+      padding: 0 clamp(20px, 4vw, 32px);
     }
 
-    /* Navegación */
+    /* Header y navegación */
     .site-header {
       position: sticky;
       top: 0;
-      z-index: 100;
+      z-index: 120;
       height: var(--nav-height);
-      background: rgba(13, 17, 23, 0.92);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid transparent;
+      background: rgba(9, 11, 14, 0.55);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      transition: background-color var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .site-header.is-scrolled {
+      background: rgba(9, 11, 14, 0.86);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom-color: var(--border);
+      box-shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.8);
     }
 
     .nav-inner {
@@ -111,32 +216,41 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
       text-decoration: none;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-      font-size: 1rem;
+      font-family: var(--font-display);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      font-size: 0.98rem;
       white-space: nowrap;
+      color: var(--text-primary);
     }
 
     .brand-mark {
       display: grid;
       place-items: center;
-      width: 30px;
-      height: 30px;
+      width: 32px;
+      height: 32px;
       border-radius: var(--radius-sm);
-      background: var(--bg-card);
-      border: 1px solid var(--border-strong);
+      background: linear-gradient(180deg, rgba(224, 138, 60, 0.14), rgba(224, 138, 60, 0.04));
+      border: 1px solid rgba(224, 138, 60, 0.4);
       color: var(--accent);
       font-family: var(--font-mono);
-      font-size: 0.8rem;
-      font-weight: 700;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .brand:hover .brand-mark {
+      border-color: var(--accent);
+      transform: translateY(-1px);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 4px;
+      gap: 2px;
       list-style: none;
       margin: 0;
       padding: 0;
@@ -144,23 +258,23 @@
 
     .nav-links a {
       display: inline-block;
-      padding: 6px 11px;
+      padding: 7px 12px;
       border-radius: var(--radius-sm);
       text-decoration: none;
-      font-size: 0.9rem;
+      font-size: 0.875rem;
       font-weight: 500;
       color: var(--text-secondary);
       transition: color var(--transition), background-color var(--transition);
     }
 
-    .nav-links a:hover,
-    .nav-links a.active {
+    .nav-links a:hover {
       color: var(--text-primary);
-      background: var(--bg-card);
+      background: rgba(255, 255, 255, 0.04);
     }
 
     .nav-links a.active {
       color: var(--accent);
+      background: var(--accent-soft);
     }
 
     .menu-toggle {
@@ -174,320 +288,527 @@
       background: var(--bg-card);
       color: var(--text-primary);
       cursor: pointer;
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .menu-toggle:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
     }
 
     .menu-toggle svg {
-      width: 20px;
-      height: 20px;
+      width: 19px;
+      height: 19px;
     }
 
     /* Secciones */
-    section {
-      padding: 56px 0;
+    main section {
+      padding: var(--section-py) 0;
       border-bottom: 1px solid var(--border);
+      position: relative;
     }
 
-    section:last-of-type {
+    main section:last-of-type {
       border-bottom: none;
     }
 
     .section-header {
-      margin-bottom: 28px;
+      margin-bottom: clamp(30px, 4vw, 44px);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .section-kicker::before {
+      content: "";
+      width: 18px;
+      height: 1px;
+      background: var(--accent);
+      opacity: 0.85;
     }
 
     .section-title {
       margin: 0;
-      font-size: clamp(1.45rem, 2.4vw, 1.8rem);
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
       font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.25;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--text-primary);
     }
 
     .section-subtitle {
-      margin: 8px 0 0;
+      margin: 2px 0 0;
       color: var(--text-secondary);
-      max-width: 68ch;
-      font-size: 0.97rem;
+      max-width: 64ch;
+      font-size: 1rem;
+      line-height: 1.65;
     }
 
     /* Hero */
     .hero {
-      padding: 64px 0 56px;
+      padding: clamp(56px, 7.5vw, 108px) 0 clamp(68px, 8vw, 108px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
+      gap: clamp(30px, 4.5vw, 56px);
+      align-items: start;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--emerald-border);
+      background: var(--emerald-soft);
+      color: #a7f3d0;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      margin-bottom: 22px;
+      max-width: 100%;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.22);
+      flex-shrink: 0;
     }
 
     .hero-kicker {
       font-family: var(--font-mono);
-      font-size: 0.82rem;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
       color: var(--accent);
       margin: 0 0 12px;
     }
 
     .hero h1 {
       margin: 0;
-      font-size: clamp(2rem, 4vw, 2.85rem);
-      font-weight: 750;
-      line-height: 1.12;
-      letter-spacing: -0.025em;
+      font-family: var(--font-display);
+      font-size: clamp(2.55rem, 5.4vw, 4.25rem);
+      font-weight: 700;
+      line-height: 1.03;
+      letter-spacing: -0.035em;
       color: var(--text-primary);
     }
 
     .hero-role {
-      margin: 14px 0 0;
-      font-size: clamp(1rem, 1.4vw, 1.12rem);
+      margin: 18px 0 0;
+      font-size: clamp(1.02rem, 1.45vw, 1.16rem);
       font-weight: 500;
       color: var(--text-primary);
+      line-height: 1.5;
     }
 
     .hero-bio {
-      margin: 18px 0 0;
+      margin: 22px 0 0;
       color: var(--text-secondary);
-      font-size: 0.99rem;
-      max-width: 68ch;
+      font-size: 0.985rem;
+      max-width: 60ch;
       display: grid;
-      gap: 12px;
+      gap: 13px;
     }
 
     .hero-bio p {
       margin: 0;
     }
 
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 20px;
-      margin-top: 20px;
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-    }
-
-    .meta-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .meta-item svg {
-      width: 16px;
-      height: 16px;
-      color: var(--accent);
-      flex-shrink: 0;
+    .hero-bio em {
+      color: var(--text-primary);
+      font-style: italic;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-top: 26px;
+      margin-top: 28px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 7px;
-      padding: 9px 16px;
+      gap: 8px;
+      padding: 10px 18px;
       border-radius: var(--radius-sm);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 600;
       text-decoration: none;
       border: 1px solid var(--border);
       cursor: pointer;
-      transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+      transition: background-color var(--transition), border-color var(--transition), color var(--transition), transform var(--transition), box-shadow var(--transition);
       font-family: inherit;
     }
 
     .btn svg {
-      width: 16px;
-      height: 16px;
+      width: 15px;
+      height: 15px;
       flex-shrink: 0;
     }
 
     .btn-primary {
       background: var(--accent);
       border-color: var(--accent);
-      color: #0b1016;
+      color: #090b0e;
+      box-shadow: 0 10px 26px -12px rgba(224, 138, 60, 0.7);
     }
 
     .btn-primary:hover {
-      background: #79b8ff;
-      border-color: #79b8ff;
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 14px 30px -12px rgba(224, 138, 60, 0.85);
     }
 
     .btn-secondary {
-      background: var(--bg-card);
+      background: rgba(255, 255, 255, 0.03);
+      border-color: var(--border);
       color: var(--text-primary);
     }
 
     .btn-secondary:hover {
-      background: var(--bg-card-hover);
+      background: rgba(255, 255, 255, 0.07);
       border-color: var(--border-strong);
+      transform: translateY(-1px);
     }
 
-    /* Experiencia (Timeline) */
+    /* Tarjeta técnica de perfil (Hero derecha) */
+    .telemetry-panel {
+      background: linear-gradient(180deg, rgba(19, 24, 32, 0.92), rgba(15, 19, 24, 0.96));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-card);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .telemetry-panel::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 24px;
+      right: 24px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(224, 138, 60, 0.65), transparent);
+    }
+
+    .telemetry-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 4px;
+    }
+
+    .telemetry-title {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    .telemetry-code {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(224, 138, 60, 0.28);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .telemetry-list {
+      margin: 0;
+      padding: 0;
+      display: grid;
+    }
+
+    .telemetry-row {
+      display: grid;
+      gap: 3px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.055);
+    }
+
+    .telemetry-row:last-child {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+
+    .telemetry-row dt {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+    }
+
+    .telemetry-row dd {
+      margin: 0;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .telemetry-row dd span {
+      color: var(--text-secondary);
+      font-weight: 400;
+    }
+
+    /* Experiencia */
     .timeline {
       position: relative;
       display: grid;
-      gap: 18px;
-      padding-left: 22px;
+      gap: 20px;
+      padding-left: 26px;
     }
 
     .timeline::before {
       content: "";
       position: absolute;
       left: 5px;
-      top: 10px;
-      bottom: 10px;
+      top: 16px;
+      bottom: 16px;
       width: 1px;
-      background: var(--border-strong);
+      background: linear-gradient(to bottom, var(--accent), var(--border-strong) 35%, rgba(255, 255, 255, 0.05));
     }
 
     .timeline-card {
       position: relative;
       background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 20px 22px;
-      transition: border-color var(--transition);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: minmax(0, 0.34fr) minmax(0, 0.66fr);
+      gap: 18px 28px;
+      align-items: start;
+      transition: border-color var(--transition), background-color var(--transition), transform var(--transition);
     }
 
     .timeline-card:hover {
       border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+    }
+
+    .timeline-card.is-current {
+      border-color: rgba(224, 138, 60, 0.28);
+      background: linear-gradient(135deg, rgba(224, 138, 60, 0.045), rgba(19, 24, 32, 0.98) 45%);
     }
 
     .timeline-card::before {
       content: "";
       position: absolute;
-      left: -21px;
-      top: 26px;
-      width: 9px;
-      height: 9px;
+      left: -26px;
+      top: 30px;
+      width: 11px;
+      height: 11px;
       border-radius: 50%;
       background: var(--bg-base);
       border: 2px solid var(--accent);
     }
 
     .timeline-card.is-current::before {
-      border-color: var(--accent-green);
-      background: var(--accent-green);
+      background: var(--emerald);
+      border-color: var(--emerald);
+      box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.2);
     }
 
-    .card-top {
+    .exp-meta-col {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
+      flex-direction: column;
       align-items: flex-start;
-      gap: 8px 16px;
-      margin-bottom: 10px;
+      gap: 10px;
     }
 
-    .card-role {
-      margin: 0;
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    .card-org {
-      margin: 2px 0 0;
-      font-size: 0.94rem;
-      font-weight: 500;
-      color: var(--accent);
-    }
-
-    .card-meta-right {
+    .exp-badges {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
     }
 
     .date-badge {
       font-family: var(--font-mono);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--text-secondary);
-      background: var(--bg-elevated);
+      background: rgba(255, 255, 255, 0.035);
       border: 1px solid var(--border);
-      padding: 3px 9px;
-      border-radius: var(--radius-sm);
+      padding: 4px 10px;
+      border-radius: 999px;
       white-space: nowrap;
+      font-variant-numeric: tabular-nums;
     }
 
     .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--accent-green);
-      background: var(--accent-green-soft);
-      border: 1px solid rgba(63, 185, 80, 0.3);
-      padding: 3px 9px;
-      border-radius: var(--radius-sm);
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: #a7f3d0;
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      padding: 4px 10px;
+      border-radius: 999px;
       white-space: nowrap;
+    }
+
+    .status-badge::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--emerald);
+    }
+
+    .card-org {
+      margin: 0;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--accent);
+      line-height: 1.45;
+    }
+
+    .exp-body-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card-role {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      line-height: 1.3;
     }
 
     .bullet-list {
       margin: 0;
-      padding-left: 18px;
+      padding: 0;
+      list-style: none;
       color: var(--text-secondary);
       font-size: 0.94rem;
       display: grid;
-      gap: 6px;
+      gap: 8px;
     }
 
-    .bullet-list li::marker {
-      color: var(--text-muted);
+    .bullet-list li {
+      position: relative;
+      padding-left: 16px;
+    }
+
+    .bullet-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 5px;
+      height: 5px;
+      border-radius: 1px;
+      background: var(--accent);
+      opacity: 0.85;
     }
 
     /* Proyectos y Hackathons */
     .filter-bar {
-      display: flex;
+      display: inline-flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 22px;
+      gap: 6px;
+      padding: 5px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      margin-bottom: 26px;
     }
 
     .filter-btn {
-      padding: 6px 13px;
+      padding: 7px 14px;
       border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--bg-card);
+      border: 1px solid transparent;
+      background: transparent;
       color: var(--text-secondary);
       font-family: inherit;
-      font-size: 0.86rem;
-      font-weight: 600;
+      font-size: 0.85rem;
+      font-weight: 500;
       cursor: pointer;
+      font-variant-numeric: tabular-nums;
       transition: background-color var(--transition), border-color var(--transition), color var(--transition);
     }
 
     .filter-btn:hover {
       color: var(--text-primary);
-      border-color: var(--border-strong);
+      background: rgba(255, 255, 255, 0.04);
     }
 
     .filter-btn[aria-pressed="true"] {
       background: var(--accent-soft);
-      border-color: var(--accent);
-      color: var(--accent);
+      border-color: rgba(224, 138, 60, 0.45);
+      color: var(--accent-hover);
+      font-weight: 600;
     }
 
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
+      gap: 20px;
     }
 
     .project-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 20px 22px;
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      transition: border-color var(--transition), background-color var(--transition);
+      gap: 14px;
+      box-shadow: var(--shadow-card);
+      transition: border-color var(--transition), background-color var(--transition), transform var(--transition), box-shadow var(--transition);
     }
 
     .project-card:hover {
       border-color: var(--border-strong);
       background: var(--bg-card-hover);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
     }
 
     .project-card[hidden] {
@@ -500,40 +821,63 @@
 
     .project-card.is-featured {
       grid-column: 1 / -1;
-      border-color: rgba(210, 153, 34, 0.45);
+      border-color: rgba(224, 138, 60, 0.42);
+      background:
+        radial-gradient(circle at 85% 15%, rgba(224, 138, 60, 0.09), transparent 55%),
+        var(--bg-card);
     }
 
     .project-card.is-featured:hover {
-      border-color: rgba(210, 153, 34, 0.7);
+      border-color: rgba(224, 138, 60, 0.72);
     }
 
     .project-card-body {
       display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-      gap: 22px;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: 26px;
       align-items: start;
+    }
+
+    .project-compact-split {
+      display: grid;
+      grid-template-columns: minmax(0, 0.44fr) minmax(0, 0.56fr);
+      gap: 18px 28px;
+      align-items: start;
+    }
+
+    .project-compact-head {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .project-compact-body {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
     }
 
     .project-content {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 13px;
     }
 
     .project-media {
       margin: 0;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 9px;
     }
 
     .project-media-frame {
       width: 100%;
       aspect-ratio: 13 / 10;
-      border-radius: var(--radius-sm);
+      border-radius: var(--radius-md);
       overflow: hidden;
       border: 1px solid var(--border);
-      background: var(--bg-elevated);
+      background: var(--bg-surface);
+      position: relative;
     }
 
     .project-media-frame.is-3-2 {
@@ -546,11 +890,16 @@
       display: block;
       object-fit: cover;
       object-position: center;
+      transition: transform 420ms var(--ease);
+    }
+
+    .project-card:hover .project-media-frame img {
+      transform: scale(1.025);
     }
 
     .project-caption {
-      font-size: 0.82rem;
-      line-height: 1.45;
+      font-size: 0.81rem;
+      line-height: 1.5;
       color: var(--text-muted);
     }
 
@@ -559,44 +908,62 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 8px 12px;
     }
 
     .project-scope {
       display: inline-flex;
+      align-items: center;
       font-family: var(--font-mono);
-      font-size: 0.74rem;
-      padding: 3px 9px;
-      border-radius: var(--radius-sm);
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid rgba(88, 166, 255, 0.25);
+      font-size: 0.72rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
     }
 
     .project-scope.scope-award {
-      background: var(--accent-amber-soft);
-      color: #e3b341;
-      border-color: rgba(210, 153, 34, 0.35);
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      border-color: rgba(224, 138, 60, 0.36);
     }
 
     .project-meta {
       font-family: var(--font-mono);
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
     }
 
     .project-title {
       margin: 0;
-      font-size: 1.08rem;
-      font-weight: 700;
-      line-height: 1.35;
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      font-weight: 600;
+      letter-spacing: -0.018em;
+      line-height: 1.3;
+      color: var(--text-primary);
+    }
+
+    .project-card.is-featured .project-title {
+      font-size: clamp(1.26rem, 2vw, 1.48rem);
     }
 
     .project-desc {
       margin: 0;
       color: var(--text-secondary);
-      font-size: 0.93rem;
+      font-size: 0.935rem;
+      line-height: 1.65;
       flex-grow: 1;
+    }
+
+    .project-desc strong {
+      color: var(--text-primary);
+      font-weight: 600;
     }
 
     .project-team {
@@ -616,19 +983,20 @@
 
     .tag {
       font-family: var(--font-mono);
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       color: var(--text-secondary);
-      background: var(--bg-elevated);
+      background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border);
-      padding: 3px 8px;
-      border-radius: var(--radius-sm);
+      padding: 4px 9px;
+      border-radius: 6px;
     }
 
     .project-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px 16px;
-      padding-top: 10px;
+      gap: 10px 18px;
+      padding-top: 14px;
+      margin-top: auto;
       border-top: 1px solid var(--border);
       font-size: 0.86rem;
     }
@@ -636,57 +1004,88 @@
     .ext-link {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      color: var(--accent);
+      gap: 6px;
+      color: var(--accent-hover);
       text-decoration: none;
       font-weight: 500;
+      transition: color var(--transition), transform var(--transition);
     }
 
     .ext-link:hover {
-      text-decoration: underline;
+      color: #ffd0a1;
     }
 
     .ext-link svg {
       width: 14px;
       height: 14px;
+      transition: transform var(--transition);
+    }
+
+    .ext-link:hover svg {
+      transform: translate(1px, -1px);
     }
 
     .github-note {
-      margin-top: 20px;
-      padding: 14px 18px;
+      margin-top: 22px;
+      padding: 16px 20px;
       border-radius: var(--radius-md);
-      background: var(--bg-elevated);
+      background: var(--bg-surface);
       border: 1px solid var(--border);
       color: var(--text-secondary);
       font-size: 0.91rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .github-note svg {
+      width: 18px;
+      height: 18px;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .github-note p {
+      margin: 0;
     }
 
     .github-note a {
-      color: var(--accent);
+      color: var(--accent-hover);
       text-decoration: none;
       font-weight: 500;
+      border-bottom: 1px solid rgba(224, 138, 60, 0.35);
+      transition: border-color var(--transition), color var(--transition);
     }
 
     .github-note a:hover {
-      text-decoration: underline;
+      color: #ffd0a1;
+      border-bottom-color: var(--accent);
     }
 
-    /* Formación, Certificaciones e Idiomas */
+    /* Formación e idiomas */
     .edu-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
+      gap: 20px;
     }
 
     .edu-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 20px 22px;
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 14px;
+      gap: 18px;
+      box-shadow: var(--shadow-card);
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .edu-card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
     }
 
     .edu-card.full-width {
@@ -695,22 +1094,59 @@
 
     .edu-degree {
       margin: 0;
-      font-size: 1.06rem;
-      font-weight: 700;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
       line-height: 1.3;
     }
 
     .edu-school {
-      margin: 4px 0 0;
+      margin: 5px 0 0;
       color: var(--accent);
       font-weight: 500;
       font-size: 0.93rem;
     }
 
     .edu-detail {
-      margin: 8px 0 0;
+      margin: 10px 0 0;
       color: var(--text-secondary);
-      font-size: 0.89rem;
+      font-size: 0.91rem;
+    }
+
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .lang-box {
+      padding: 13px 15px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lang-name {
+      font-weight: 600;
+      font-size: 0.93rem;
+      color: var(--text-primary);
+    }
+
+    .lang-level {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--accent-hover);
+      background: var(--accent-soft);
+      border: 1px solid rgba(224, 138, 60, 0.28);
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
     }
 
     .edu-footer {
@@ -719,7 +1155,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding-top: 12px;
+      padding-top: 14px;
       border-top: 1px solid var(--border);
       font-size: 0.88rem;
       color: var(--text-secondary);
@@ -727,35 +1163,39 @@
 
     .grade-pill {
       font-family: var(--font-mono);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--text-primary);
-      background: var(--bg-elevated);
+      background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border);
-      padding: 3px 9px;
-      border-radius: var(--radius-sm);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
     }
 
     /* Certificados */
     .cert-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
+      gap: 20px;
     }
 
     .cert-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 18px 20px;
+      border-radius: var(--radius-lg);
+      padding: 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 14px;
-      transition: border-color var(--transition);
+      gap: 16px;
+      box-shadow: var(--shadow-card);
+      transition: border-color var(--transition), background-color var(--transition), transform var(--transition);
     }
 
     .cert-card:hover {
       border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
     }
 
     .cert-card.full-width {
@@ -765,7 +1205,7 @@
     .cert-body {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 14px;
     }
 
     .cert-media {
@@ -775,25 +1215,30 @@
     .cert-media-link {
       display: block;
       text-decoration: none;
+      position: relative;
+      cursor: zoom-in;
     }
 
     .cert-media-frame {
       width: 100%;
       aspect-ratio: 4 / 3;
-      padding: 10px;
-      border-radius: var(--radius-sm);
+      padding: 12px;
+      border-radius: var(--radius-md);
       border: 1px solid var(--border);
-      background: var(--bg-elevated);
+      background-color: var(--bg-surface);
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 16px 16px;
       display: flex;
       align-items: center;
       justify-content: center;
       overflow: hidden;
+      position: relative;
       transition: border-color var(--transition);
     }
 
     .cert-media-link:hover .cert-media-frame,
     .cert-media-link:focus-visible .cert-media-frame {
-      border-color: var(--accent);
+      border-color: rgba(224, 138, 60, 0.65);
     }
 
     .cert-media-frame img {
@@ -803,8 +1248,13 @@
       height: auto;
       display: block;
       object-fit: contain;
-      border-radius: 3px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      border-radius: 4px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+      transition: transform 320ms var(--ease);
+    }
+
+    .cert-media-link:hover .cert-media-frame img {
+      transform: scale(1.02);
     }
 
     .cert-top {
@@ -813,13 +1263,15 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
 
     .cert-title {
       margin: 0;
-      font-size: 1.06rem;
-      font-weight: 700;
+      font-family: var(--font-display);
+      font-size: 1.07rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
       line-height: 1.3;
     }
 
@@ -827,13 +1279,14 @@
       margin: 4px 0 0;
       color: var(--accent);
       font-weight: 500;
-      font-size: 0.93rem;
+      font-size: 0.9rem;
     }
 
     .cert-detail {
-      margin: 8px 0 0;
+      margin: 9px 0 0;
       color: var(--text-secondary);
-      font-size: 0.89rem;
+      font-size: 0.88rem;
+      line-height: 1.58;
     }
 
     .cert-footer {
@@ -842,99 +1295,156 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding-top: 12px;
+      padding-top: 13px;
       border-top: 1px solid var(--border);
-      font-size: 0.86rem;
+      font-size: 0.84rem;
     }
 
     .cert-status {
       color: var(--text-muted);
-      font-size: 0.84rem;
+      font-size: 0.82rem;
     }
 
     .cert-actions {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
     }
 
     /* Herramientas y Stack */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
+      gap: 20px;
     }
 
     .skill-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 20px 22px;
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      box-shadow: var(--shadow-card);
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .skill-card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
     }
 
     .skill-card.full-width {
       grid-column: 1 / -1;
     }
 
+    .skill-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
     .skill-card h3 {
-      margin: 0 0 12px;
-      font-size: 1rem;
-      font-weight: 700;
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
       color: var(--text-primary);
+    }
+
+    .skill-index {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
     }
 
     .skill-pills {
       display: flex;
       flex-wrap: wrap;
-      gap: 7px;
+      gap: 8px;
       list-style: none;
       margin: 0;
       padding: 0;
     }
 
     .skill-pill {
-      padding: 4px 10px;
+      padding: 6px 12px;
       border-radius: var(--radius-sm);
-      background: var(--bg-elevated);
+      background: rgba(255, 255, 255, 0.035);
       border: 1px solid var(--border);
       color: var(--text-primary);
-      font-size: 0.85rem;
+      font-size: 0.86rem;
+      font-weight: 500;
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .skill-pill:hover {
+      border-color: rgba(224, 138, 60, 0.45);
+      background: rgba(224, 138, 60, 0.08);
     }
 
     .skill-text {
       margin: 0;
       color: var(--text-secondary);
-      font-size: 0.92rem;
+      font-size: 0.94rem;
+      line-height: 1.7;
+      max-width: 82ch;
     }
 
     /* Contacto */
     .contact-box {
-      background: var(--bg-card);
+      background:
+        radial-gradient(circle at 12% 10%, rgba(224, 138, 60, 0.085), transparent 48%),
+        var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 26px;
+      border-radius: var(--radius-lg);
+      padding: clamp(24px, 4vw, 38px);
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-      gap: 24px;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(24px, 4vw, 40px);
       align-items: start;
+      box-shadow: var(--shadow-card);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-box::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 32px;
+      right: 32px;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(224, 138, 60, 0.7), transparent 70%);
+    }
+
+    .contact-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
 
     .contact-copy h2 {
-      margin: 0 0 8px;
-      font-size: 1.45rem;
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 2.8vw, 2.15rem);
       font-weight: 700;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
     }
 
     .contact-copy p {
-      margin: 0;
+      margin: 2px 0 0;
       color: var(--text-secondary);
-      font-size: 0.95rem;
+      font-size: 0.96rem;
+      max-width: 44ch;
     }
 
     .contact-cards {
       display: grid;
-      gap: 10px;
+      gap: 11px;
     }
 
     .contact-item {
@@ -942,19 +1452,26 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      padding: 12px 14px;
-      border-radius: var(--radius-sm);
-      background: var(--bg-elevated);
+      gap: 12px;
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
       border: 1px solid var(--border);
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .contact-item:hover {
+      border-color: var(--border-strong);
+      background: rgba(255, 255, 255, 0.03);
     }
 
     .contact-link {
       display: inline-flex;
       align-items: center;
-      gap: 11px;
+      gap: 12px;
       text-decoration: none;
       min-width: 0;
+      flex: 1 1 auto;
     }
 
     .contact-link > span:last-child {
@@ -962,16 +1479,17 @@
     }
 
     .contact-link:hover .contact-value {
-      color: var(--accent);
+      color: var(--accent-hover);
     }
 
     .contact-icon {
       display: grid;
       place-items: center;
-      width: 34px;
-      height: 34px;
+      width: 38px;
+      height: 38px;
       border-radius: var(--radius-sm);
       background: var(--accent-soft);
+      border: 1px solid rgba(224, 138, 60, 0.25);
       color: var(--accent);
       flex-shrink: 0;
     }
@@ -984,16 +1502,16 @@
     .contact-label {
       display: block;
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.08em;
       color: var(--text-muted);
     }
 
     .contact-value {
       display: block;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       color: var(--text-primary);
       word-break: break-word;
       overflow-wrap: anywhere;
@@ -1001,7 +1519,7 @@
     }
 
     .copy-btn {
-      padding: 6px 11px;
+      padding: 7px 13px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border);
       background: var(--bg-card);
@@ -1010,26 +1528,27 @@
       font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
-      transition: border-color var(--transition), color var(--transition);
+      transition: border-color var(--transition), color var(--transition), background-color var(--transition);
     }
 
     .copy-btn:hover {
       border-color: var(--accent);
-      color: var(--accent);
+      color: var(--accent-hover);
+      background: var(--accent-soft);
     }
 
     .copy-feedback {
-      min-height: 1.2em;
-      margin-top: 10px;
+      min-height: 1.3em;
+      margin-top: 6px;
       font-size: 0.82rem;
-      color: var(--accent-green);
+      color: var(--emerald);
       font-family: var(--font-mono);
     }
 
     /* Footer */
     .site-footer {
       border-top: 1px solid var(--border);
-      padding: 24px 0 32px;
+      padding: 28px 0 40px;
       color: var(--text-muted);
       font-size: 0.86rem;
     }
@@ -1046,14 +1565,151 @@
       color: var(--text-secondary);
       text-decoration: none;
       font-weight: 500;
+      transition: color var(--transition);
     }
 
     .footer-top:hover {
+      color: var(--accent-hover);
+    }
+
+    /* Botón flotante volver arriba */
+    .back-to-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 90;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: rgba(19, 24, 32, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: var(--text-primary);
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity var(--transition), transform var(--transition), border-color var(--transition), color var(--transition);
+    }
+
+    .back-to-top.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .back-to-top:hover {
+      border-color: var(--accent);
       color: var(--accent);
     }
 
+    .back-to-top svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* Lightbox de certificados */
+    .lightbox-dialog {
+      padding: 0;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      max-width: min(940px, 92vw);
+      max-height: 90vh;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.85);
+      overflow: hidden;
+    }
+
+    .lightbox-dialog::backdrop {
+      background: rgba(5, 7, 10, 0.82);
+      backdrop-filter: blur(6px);
+    }
+
+    .lightbox-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 16px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+
+    .lightbox-caption {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .lightbox-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .lightbox-close {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: border-color var(--transition), color var(--transition);
+    }
+
+    .lightbox-close:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .lightbox-stage {
+      padding: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-base);
+      max-height: calc(90vh - 64px);
+    }
+
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: calc(90vh - 104px);
+      width: auto;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+    }
+
+    /* Animación de entrada progresiva (solo se oculta vía JS cuando está bajo el viewport) */
+    .reveal-pending {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 560ms var(--ease), transform 560ms var(--ease);
+    }
+
+    .reveal-pending.is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     /* Responsive */
-    @media (max-width: 860px) {
+    @media (max-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
       .menu-toggle {
         display: inline-flex;
       }
@@ -1066,8 +1722,10 @@
         flex-direction: column;
         align-items: stretch;
         gap: 4px;
-        padding: 14px 24px 18px;
-        background: rgba(13, 17, 23, 0.98);
+        padding: 14px 20px 20px;
+        background: rgba(9, 11, 14, 0.97);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
         border-bottom: 1px solid var(--border);
         display: none;
       }
@@ -1080,42 +1738,64 @@
         padding: 10px 12px;
         font-size: 0.96rem;
       }
-    }
 
-    @media (max-width: 820px) {
-      .projects-grid,
+      .timeline-card,
       .project-card-body,
-      .edu-grid,
-      .cert-grid,
-      .skills-grid,
+      .project-compact-split,
       .contact-box {
         grid-template-columns: 1fr;
       }
 
-      .hero {
-        padding: 44px 0 42px;
+      .cert-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
     @media (max-width: 720px) {
-      section {
-        padding: 44px 0;
+      .projects-grid,
+      .edu-grid,
+      .cert-grid,
+      .skills-grid,
+      .lang-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 40px 0 56px;
       }
 
       .timeline {
-        padding-left: 18px;
+        padding-left: 20px;
       }
 
       .timeline-card {
-        padding: 18px;
+        padding: 20px;
       }
 
       .timeline-card::before {
-        left: -17px;
+        left: -20px;
+        top: 25px;
       }
 
-      .contact-box {
+      .project-card,
+      .edu-card,
+      .skill-card {
         padding: 20px;
+      }
+
+      .filter-bar {
+        display: flex;
+        width: 100%;
+      }
+
+      .filter-btn {
+        flex: 1 1 auto;
+        text-align: center;
+      }
+
+      .back-to-top {
+        right: 14px;
+        bottom: 14px;
       }
     }
 
@@ -1128,13 +1808,22 @@
         transition-duration: 0.01ms !important;
         animation-duration: 0.01ms !important;
       }
+
+      .reveal-pending {
+        opacity: 1 !important;
+        transform: none !important;
+      }
     }
   </style>
 </head>
 <body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="ambient-grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
   <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a class="brand" href="#perfil" aria-label="Inicio — Eduardo Ugarte Álvarez">
         <span class="brand-mark" aria-hidden="true">EU</span>
@@ -1173,70 +1862,95 @@
     <!-- Hero / Sobre mí -->
     <section id="perfil" class="hero">
       <div class="container">
-        <p class="hero-kicker">Robótica industrial · Automatización · Visión artificial e IA</p>
-        <h1>Eduardo Ugarte Álvarez</h1>
-        <p class="hero-role">
-          Graduado en Ingeniería Robótica · Máster en Robótica y Automatización (UPM) · Prácticas en Siemens Digital Industries
-        </p>
+        <div class="hero-grid">
+          <div class="hero-main">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>En prácticas · Siemens Digital Industries (Madrid)</span>
+            </div>
 
-        <div class="hero-bio">
-          <p>
-            Soy de Ampuero (Cantabria) y actualmente vivo en Madrid mientras curso el Máster en Robótica y Automatización en la Universidad Politécnica de Madrid (UPM).
-          </p>
-          <p>
-            Desde el 3 de noviembre de 2026 estoy haciendo prácticas en Siemens Digital Industries en automatización industrial e Industria 4.0, plaza a la que accedí tras ganar en septiembre el hackathon <em>Hack the Factory</em> en Tres Cantos. Antes trabajé en BSP Sistemas Europa programando robots industriales ABB y Fanuc, PLCs Beckhoff y Siemens y sistemas de visión artificial en Python con YOLO.
-          </p>
-          <p>
-            También trabajo en visión por computador, aprendizaje por refuerzo y en la aplicación de modelos LLM y VLM al control de robots y búsqueda semántica.
-          </p>
-        </div>
+            <p class="hero-kicker">Robótica industrial · Automatización · Visión artificial e IA</p>
+            <h1>Eduardo Ugarte Álvarez</h1>
+            <p class="hero-role">
+              Graduado en Ingeniería Robótica · Máster en Robótica y Automatización (UPM) · Prácticas en Siemens Digital Industries
+            </p>
 
-        <div class="hero-meta">
-          <span class="meta-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-            Ampuero (Cantabria) · Madrid
-          </span>
-          <span class="meta-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
-              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
-            </svg>
-            Siemens Digital Industries · UPM
-          </span>
-        </div>
+            <div class="hero-bio">
+              <p>
+                Soy de Ampuero (Cantabria) y actualmente vivo en Madrid mientras curso el Máster en Robótica y Automatización en la Universidad Politécnica de Madrid (UPM).
+              </p>
+              <p>
+                Desde el 3 de noviembre de 2026 estoy haciendo prácticas en Siemens Digital Industries en automatización industrial e Industria 4.0, plaza a la que accedí tras ganar en septiembre el hackathon <em>Hack the Factory</em> en Tres Cantos. Antes trabajé en BSP Sistemas Europa programando robots industriales ABB y Fanuc, PLCs Beckhoff y Siemens y sistemas de visión artificial en Python con YOLO.
+              </p>
+              <p>
+                También trabajo en visión por computador, aprendizaje por refuerzo y en la aplicación de modelos LLM y VLM al control de robots y búsqueda semántica.
+              </p>
+            </div>
 
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#proyectos">Ver proyectos y premios</a>
-          <a
-            class="btn btn-secondary"
-            href="https://github.com/eduardougartealvarez-sketch"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-          </a>
-          <a
-            class="btn btn-secondary"
-            href="https://www.linkedin.com/in/eduardo-ugarte-%C3%A1lvarez-637906334"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            LinkedIn
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-          </a>
-          <a class="btn btn-secondary" href="#contacto">Contacto</a>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#proyectos">Ver proyectos y premios</a>
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/eduardougartealvarez-sketch"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://www.linkedin.com/in/eduardo-ugarte-%C3%A1lvarez-637906334"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#contacto">Contacto</a>
+            </div>
+          </div>
+
+          <aside class="telemetry-panel" aria-label="Resumen técnico de perfil">
+            <div class="telemetry-head">
+              <h2 class="telemetry-title">Resumen de perfil</h2>
+              <span class="telemetry-code">2026</span>
+            </div>
+            <dl class="telemetry-list">
+              <div class="telemetry-row">
+                <dt>Ubicación</dt>
+                <dd>Ampuero (Cantabria) · Madrid</dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Actualidad</dt>
+                <dd>Siemens Digital Industries <span>· Automatización / Industria 4.0</span></dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Máster</dt>
+                <dd>Robótica y Automatización <span>· UPM (2026 – Presente)</span></dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Grado</dt>
+                <dd>Ingeniería Robótica <span>· UA (7,45/10 · 2021 – 2026)</span></dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Reconocimientos 2026</dt>
+                <dd>NASA Space Apps Madrid <span>· Global Nominees · Hack the Factory</span></dd>
+              </div>
+              <div class="telemetry-row">
+                <dt>Idiomas</dt>
+                <dd>Castellano nativo · Inglés C1 <span>(Cambridge, jun. 2026)</span></dd>
+              </div>
+            </dl>
+          </aside>
         </div>
       </div>
     </section>
@@ -1244,7 +1958,8 @@
     <!-- Experiencia -->
     <section id="experiencia">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / Trayectoria</span>
           <h2 class="section-title">Experiencia</h2>
           <p class="section-subtitle">
             Experiencia en planta con células robotizadas, PLCs, visión artificial y mi etapa actual de prácticas en automatización industrial.
@@ -1252,51 +1967,55 @@
         </div>
 
         <div class="timeline">
-          <article class="timeline-card is-current">
-            <div class="card-top">
-              <div>
-                <h3 class="card-role">Prácticas en Automatización Industrial / Industria 4.0</h3>
-                <p class="card-org">Siemens Digital Industries · Madrid (gestión vía Talentoteca / FUE)</p>
-              </div>
-              <div class="card-meta-right">
+          <article class="timeline-card is-current reveal">
+            <div class="exp-meta-col">
+              <div class="exp-badges">
                 <span class="status-badge">Actualidad</span>
                 <span class="date-badge">3 nov. 2026 – Presente</span>
               </div>
+              <p class="card-org">Siemens Digital Industries · Madrid (gestión vía Talentoteca / FUE)</p>
             </div>
-            <ul class="bullet-list">
-              <li>Me incorporé el 3 de noviembre de 2026 tras ganar el Siemens Industrial Hackathon <em>Hack the Factory</em> el 24 de septiembre de 2026 en Tres Cantos, que formaba parte del proceso de selección.</li>
-              <li>Completé la formación oficial SITRAIN TIA Portal Programación 1 (TIA-PRO1) con certificado en noviembre de 2026.</li>
-            </ul>
+            <div class="exp-body-col">
+              <h3 class="card-role">Prácticas en Automatización Industrial / Industria 4.0</h3>
+              <ul class="bullet-list">
+                <li>Me incorporé el 3 de noviembre de 2026 tras ganar el Siemens Industrial Hackathon <em>Hack the Factory</em> el 24 de septiembre de 2026 en Tres Cantos, que formaba parte del proceso de selección.</li>
+                <li>Completé la formación oficial SITRAIN TIA Portal Programación 1 (TIA-PRO1) con certificado en noviembre de 2026.</li>
+              </ul>
+            </div>
           </article>
 
-          <article class="timeline-card">
-            <div class="card-top">
-              <div>
-                <h3 class="card-role">Programador de Automatización</h3>
-                <p class="card-org">BSP Sistemas Europa S.L.</p>
+          <article class="timeline-card reveal">
+            <div class="exp-meta-col">
+              <div class="exp-badges">
+                <span class="date-badge">2025 – 2026</span>
               </div>
-              <span class="date-badge">2025 – 2026</span>
+              <p class="card-org">BSP Sistemas Europa S.L.</p>
             </div>
-            <ul class="bullet-list">
-              <li>Programé y puse en marcha robots industriales ABB (RAPID y RobotStudio) y Fanuc.</li>
-              <li>Desarrollé y optimicé lógica de control en PLCs Beckhoff (TwinCAT) y Siemens.</li>
-              <li>Implementé sistemas de visión artificial en Python con YOLO para detectar errores y clasificar piezas en tiempo real.</li>
-            </ul>
+            <div class="exp-body-col">
+              <h3 class="card-role">Programador de Automatización</h3>
+              <ul class="bullet-list">
+                <li>Programé y puse en marcha robots industriales ABB (RAPID y RobotStudio) y Fanuc.</li>
+                <li>Desarrollé y optimicé lógica de control en PLCs Beckhoff (TwinCAT) y Siemens.</li>
+                <li>Implementé sistemas de visión artificial en Python con YOLO para detectar errores y clasificar piezas en tiempo real.</li>
+              </ul>
+            </div>
           </article>
 
-          <article class="timeline-card">
-            <div class="card-top">
-              <div>
-                <h3 class="card-role">Prácticas Externas</h3>
-                <p class="card-org">BSP Sistemas Europa S.L.</p>
+          <article class="timeline-card reveal">
+            <div class="exp-meta-col">
+              <div class="exp-badges">
+                <span class="date-badge">Jul. 2025 – Ago. 2025</span>
               </div>
-              <span class="date-badge">Jul. 2025 – Ago. 2025</span>
+              <p class="card-org">BSP Sistemas Europa S.L.</p>
             </div>
-            <ul class="bullet-list">
-              <li>Intervine en la célula principal de 10 robots ABB.</li>
-              <li>Ajusté trayectorias complejas y calibré sensores de fuerza y TCPs.</li>
-              <li>Corregí oscilaciones en motores reales mediante ajuste de parámetros PID.</li>
-            </ul>
+            <div class="exp-body-col">
+              <h3 class="card-role">Prácticas Externas</h3>
+              <ul class="bullet-list">
+                <li>Intervine en la célula principal de 10 robots ABB.</li>
+                <li>Ajusté trayectorias complejas y calibré sensores de fuerza y TCPs.</li>
+                <li>Corregí oscilaciones en motores reales mediante ajuste de parámetros PID.</li>
+              </ul>
+            </div>
           </article>
         </div>
       </div>
@@ -1305,14 +2024,15 @@
     <!-- Proyectos y Hackathons -->
     <section id="proyectos">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / Proyectos y reconocimientos</span>
           <h2 class="section-title">Proyectos, hackathons y premios</h2>
           <p class="section-subtitle">
             Hackathons recientes, un premio de emprendimiento en la Universidad de Alicante, Trabajo de Fin de Grado y trabajos del Máster en la UPM.
           </p>
         </div>
 
-        <div class="filter-bar" role="group" aria-label="Filtrar proyectos por categoría">
+        <div class="filter-bar reveal" role="group" aria-label="Filtrar proyectos por categoría">
           <button class="filter-btn" type="button" data-filter="todos" aria-pressed="true">Todos (7)</button>
           <button class="filter-btn" type="button" data-filter="premios" aria-pressed="false">Hackathons y premios (3)</button>
           <button class="filter-btn" type="button" data-filter="master" aria-pressed="false">Máster UPM (2)</button>
@@ -1320,7 +2040,7 @@
         </div>
 
         <div class="projects-grid">
-          <article class="project-card is-featured" data-category="premios">
+          <article class="project-card is-featured reveal" data-category="premios">
             <div class="project-card-body">
               <div class="project-content">
                 <div class="project-top">
@@ -1394,23 +2114,29 @@
             </div>
           </article>
 
-          <article class="project-card is-wide" data-category="premios">
-            <div class="project-top">
-              <span class="project-scope scope-award">Ganadores</span>
-              <span class="project-meta">24 sep. 2026 · Tres Cantos · 6 h</span>
+          <article class="project-card is-wide reveal" data-category="premios">
+            <div class="project-compact-split">
+              <div class="project-compact-head">
+                <div class="project-top">
+                  <span class="project-scope scope-award">Ganadores</span>
+                  <span class="project-meta">24 sep. 2026 · Tres Cantos · 6 h</span>
+                </div>
+                <h3 class="project-title">Hack the Factory — Siemens Industrial Hackathon</h3>
+              </div>
+              <div class="project-compact-body">
+                <p class="project-desc">
+                  Hackathon industrial de 6 horas en equipo junto a Víctor Gil y Brais, resolviendo tres retos de Industria 4.0: <em>Automation &amp; AI</em>, <em>Industrial Edge</em> e <em>Industrial Cybersecurity</em>. El evento formaba parte del proceso de selección para las prácticas en Siemens Digital Industries.
+                </p>
+                <ul class="tag-list" aria-label="Retos del hackathon">
+                  <li class="tag">Automation &amp; AI</li>
+                  <li class="tag">Industrial Edge</li>
+                  <li class="tag">Industrial Cybersecurity</li>
+                </ul>
+              </div>
             </div>
-            <h3 class="project-title">Hack the Factory — Siemens Industrial Hackathon</h3>
-            <p class="project-desc">
-              Hackathon industrial de 6 horas en equipo junto a Víctor Gil y Brais, resolviendo tres retos de Industria 4.0: <em>Automation &amp; AI</em>, <em>Industrial Edge</em> e <em>Industrial Cybersecurity</em>. El evento formaba parte del proceso de selección para las prácticas en Siemens Digital Industries.
-            </p>
-            <ul class="tag-list" aria-label="Retos del hackathon">
-              <li class="tag">Automation &amp; AI</li>
-              <li class="tag">Industrial Edge</li>
-              <li class="tag">Industrial Cybersecurity</li>
-            </ul>
           </article>
 
-          <article class="project-card is-wide" data-category="premios">
+          <article class="project-card is-wide reveal" data-category="premios">
             <div class="project-card-body">
               <div class="project-content">
                 <div class="project-top">
@@ -1457,7 +2183,7 @@
             </div>
           </article>
 
-          <article class="project-card" data-category="grado">
+          <article class="project-card reveal" data-category="grado">
             <div class="project-top">
               <span class="project-scope">TFG · Grupo RoViT</span>
               <span class="project-meta">Universidad de Alicante</span>
@@ -1484,7 +2210,7 @@
             </div>
           </article>
 
-          <article class="project-card" data-category="master">
+          <article class="project-card reveal" data-category="master">
             <div class="project-top">
               <span class="project-scope">Máster UPM</span>
             </div>
@@ -1500,7 +2226,7 @@
             </ul>
           </article>
 
-          <article class="project-card" data-category="master">
+          <article class="project-card reveal" data-category="master">
             <div class="project-top">
               <span class="project-scope">Máster UPM</span>
             </div>
@@ -1515,7 +2241,7 @@
             </ul>
           </article>
 
-          <article class="project-card" data-category="grado">
+          <article class="project-card reveal" data-category="grado">
             <div class="project-top">
               <span class="project-scope">Colaboración internacional</span>
             </div>
@@ -1530,21 +2256,27 @@
           </article>
         </div>
 
-        <p class="github-note">
-          En mi perfil público de GitHub (<a href="https://github.com/eduardougartealvarez-sketch" target="_blank" rel="noopener noreferrer">github.com/eduardougartealvarez-sketch</a>) tengo públicos este <a href="https://github.com/eduardougartealvarez-sketch/portfolio" target="_blank" rel="noopener noreferrer">portfolio</a> y el repositorio <a href="https://github.com/eduardougartealvarez-sketch/datos" target="_blank" rel="noopener noreferrer">datos</a> (Python). Los repositorios de los trabajos del máster son privados o están alojados en cuentas de compañeros.
-        </p>
+        <div class="github-note reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+          <p>
+            En mi perfil público de GitHub (<a href="https://github.com/eduardougartealvarez-sketch" target="_blank" rel="noopener noreferrer">github.com/eduardougartealvarez-sketch</a>) tengo públicos este <a href="https://github.com/eduardougartealvarez-sketch/portfolio" target="_blank" rel="noopener noreferrer">portfolio</a> y el repositorio <a href="https://github.com/eduardougartealvarez-sketch/datos" target="_blank" rel="noopener noreferrer">datos</a> (Python). Los repositorios de los trabajos del máster son privados o están alojados en cuentas de compañeros.
+          </p>
+        </div>
       </div>
     </section>
 
     <!-- Formación e idiomas -->
     <section id="formacion">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / Formación</span>
           <h2 class="section-title">Formación e idiomas</h2>
         </div>
 
         <div class="edu-grid">
-          <article class="edu-card">
+          <article class="edu-card reveal">
             <div>
               <h3 class="edu-degree">Máster en Robótica y Automatización</h3>
               <p class="edu-school">Universidad Politécnica de Madrid (UPM)</p>
@@ -1555,7 +2287,7 @@
             </div>
           </article>
 
-          <article class="edu-card">
+          <article class="edu-card reveal">
             <div>
               <h3 class="edu-degree">Grado en Ingeniería Robótica</h3>
               <p class="edu-school">Universidad de Alicante</p>
@@ -1566,11 +2298,21 @@
             </div>
           </article>
 
-          <article class="edu-card full-width">
+          <article class="edu-card full-width reveal">
             <div>
               <h3 class="edu-degree">Idiomas</h3>
               <p class="edu-school">Castellano e Inglés</p>
               <p class="edu-detail">Castellano nativo. Inglés nivel C1 acreditado con el <em>Cambridge Certificate in Advanced English</em> (junio de 2026).</p>
+              <div class="lang-grid">
+                <div class="lang-box">
+                  <span class="lang-name">Castellano</span>
+                  <span class="lang-level">Nativo</span>
+                </div>
+                <div class="lang-box">
+                  <span class="lang-name">Inglés</span>
+                  <span class="lang-level">C1 · Cambridge</span>
+                </div>
+              </div>
             </div>
             <div class="edu-footer">
               <span class="grade-pill">Inglés C1 · Cambridge</span>
@@ -1584,7 +2326,8 @@
     <!-- Certificados -->
     <section id="certificados">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 / Acreditaciones</span>
           <h2 class="section-title">Certificados</h2>
           <p class="section-subtitle">
             Formación técnica y acreditaciones que he completado.
@@ -1592,7 +2335,7 @@
         </div>
 
         <div class="cert-grid">
-          <article class="cert-card" data-cert="nasa-space-apps">
+          <article class="cert-card reveal" data-cert="nasa-space-apps">
             <div class="cert-body">
               <figure class="cert-media">
                 <a
@@ -1600,6 +2343,7 @@
                   href="assets/cert-nasa.jpg"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-lightbox-title="Galactic Problem Solver — NASA Space Apps Challenge"
                   aria-label="Abrir certificado completo de NASA Space Apps Challenge Galactic Problem Solver"
                 >
                   <div class="cert-media-frame">
@@ -1641,7 +2385,7 @@
             </div>
           </article>
 
-          <article class="cert-card" data-cert="tia-pro1">
+          <article class="cert-card reveal" data-cert="tia-pro1">
             <div class="cert-body">
               <figure class="cert-media">
                 <a
@@ -1649,6 +2393,7 @@
                   href="assets/cert-tia-portal.jpg"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-lightbox-title="SITRAIN TIA Portal Programación 1 (TIA-PRO1)"
                   aria-label="Abrir certificado completo de SITRAIN TIA Portal Programación 1 (TIA-PRO1)"
                 >
                   <div class="cert-media-frame">
@@ -1690,7 +2435,7 @@
             </div>
           </article>
 
-          <article class="cert-card" data-cert="aesa-a1a3">
+          <article class="cert-card reveal" data-cert="aesa-a1a3">
             <div class="cert-body">
               <figure class="cert-media">
                 <a
@@ -1698,6 +2443,7 @@
                   href="assets/cert-aesa-a1a3.jpg"
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-lightbox-title="Piloto de dron — Categoría Abierta A1/A3 (AESA / EASA)"
                   aria-label="Abrir certificado completo de piloto de dron A1/A3 de AESA/EASA"
                 >
                   <div class="cert-media-frame">
@@ -1739,7 +2485,7 @@
             </div>
           </article>
 
-          <article class="cert-card full-width" data-cert="cambridge-c1">
+          <article class="cert-card full-width reveal" data-cert="cambridge-c1">
             <div>
               <div class="cert-top">
                 <span class="project-scope">Idiomas · Nivel C1</span>
@@ -1765,13 +2511,17 @@
     <!-- Herramientas y stack -->
     <section id="herramientas">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 / Capacidades</span>
           <h2 class="section-title">Herramientas y stack técnico</h2>
         </div>
 
         <div class="skills-grid">
-          <article class="skill-card">
-            <h3>Programación y simulación</h3>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <h3>Programación y simulación</h3>
+              <span class="skill-index">01</span>
+            </div>
             <ul class="skill-pills">
               <li class="skill-pill">Python</li>
               <li class="skill-pill">C</li>
@@ -1786,8 +2536,11 @@
             </ul>
           </article>
 
-          <article class="skill-card">
-            <h3>Robótica industrial, PLCs y control</h3>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <h3>Robótica industrial, PLCs y control</h3>
+              <span class="skill-index">02</span>
+            </div>
             <ul class="skill-pills">
               <li class="skill-pill">Robots ABB (RAPID)</li>
               <li class="skill-pill">Robots Fanuc</li>
@@ -1799,8 +2552,11 @@
             </ul>
           </article>
 
-          <article class="skill-card full-width">
-            <h3>IA y visión por computador</h3>
+          <article class="skill-card full-width reveal">
+            <div class="skill-card-head">
+              <h3>IA y visión por computador</h3>
+              <span class="skill-index">03</span>
+            </div>
             <p class="skill-text">
               Detección de objetos, clases y poses con YOLO; integración de LLMs y VLMs (incluyendo ejecución local y arquitecturas híbridas con máquinas de estados); Deep Reinforcement Learning con Stable Baselines 3 y Gymnasium; y Visión Artificial y Deep Learning optimizando modelos CNN y MLP con Keras mediante ajuste fino de hiperparámetros y arquitecturas, Early Stopping, Dropout y comparativa de funciones de activación.
             </p>
@@ -1812,8 +2568,9 @@
     <!-- Contacto -->
     <section id="contacto">
       <div class="container">
-        <div class="contact-box">
+        <div class="contact-box reveal">
           <div class="contact-copy">
+            <span class="section-kicker">06 / Contacto</span>
             <h2>Contacto</h2>
             <p>
               Si quieres escribirme por algún proyecto de robótica, automatización o inteligencia artificial, puedes hacerlo por correo o a través de LinkedIn y GitHub.
@@ -1897,6 +2654,38 @@
     </div>
   </footer>
 
+  <a class="back-to-top" id="back-to-top" href="#perfil" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </a>
+
+  <dialog class="lightbox-dialog" id="cert-lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-bar">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+      <div class="lightbox-controls">
+        <a class="ext-link" id="lightbox-external" href="#" target="_blank" rel="noopener noreferrer">
+          Abrir original
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+        <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Cerrar vista ampliada">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightbox-image" src="" alt="">
+    </div>
+  </dialog>
+
   <script>
     (function () {
       const menuToggle = document.querySelector(".menu-toggle");
@@ -1933,6 +2722,42 @@
         });
       }
 
+      /* Header scroll state, barra de progreso y botón volver arriba */
+      const siteHeader = document.getElementById("site-header");
+      const scrollProgress = document.getElementById("scroll-progress");
+      const backToTop = document.getElementById("back-to-top");
+      let ticking = false;
+
+      function updateScrollUI() {
+        ticking = false;
+        const y = window.scrollY || window.pageYOffset || 0;
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const ratio = Math.min(1, Math.max(0, y / maxScroll));
+
+        if (siteHeader) {
+          siteHeader.classList.toggle("is-scrolled", y > 18);
+        }
+        if (scrollProgress) {
+          scrollProgress.style.width = (ratio * 100).toFixed(2) + "%";
+        }
+        if (backToTop) {
+          backToTop.classList.toggle("is-visible", y > 480);
+        }
+      }
+
+      window.addEventListener(
+        "scroll",
+        function () {
+          if (!ticking) {
+            ticking = true;
+            window.requestAnimationFrame(updateScrollUI);
+          }
+        },
+        { passive: true }
+      );
+      updateScrollUI();
+
+      /* Filtro de proyectos */
       const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
       const projectCards = Array.from(document.querySelectorAll(".project-card"));
 
@@ -1948,13 +2773,17 @@
             const category = card.getAttribute("data-category");
             const visible = filter === "todos" || category === filter;
             card.hidden = !visible;
+            if (visible && card.classList.contains("reveal-pending")) {
+              card.classList.add("is-revealed");
+            }
           });
         });
       });
 
+      /* Resaltado de sección activa en nav */
       const sections = Array.from(document.querySelectorAll("main section[id]"));
       if ("IntersectionObserver" in window && sections.length > 0) {
-        const observer = new IntersectionObserver(
+        const navObserver = new IntersectionObserver(
           function (entries) {
             entries.forEach(function (entry) {
               if (!entry.isIntersecting) return;
@@ -1969,10 +2798,108 @@
         );
 
         sections.forEach(function (section) {
-          observer.observe(section);
+          navObserver.observe(section);
         });
       }
 
+      /* Reveal on scroll progresivo: solo oculta elementos por debajo del viewport inicial */
+      const prefersReducedMotion =
+        window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const revealEls = Array.from(document.querySelectorAll(".reveal"));
+
+      if (!prefersReducedMotion && "IntersectionObserver" in window && revealEls.length > 0) {
+        const viewportThreshold = window.innerHeight * 0.95;
+        const pendingEls = [];
+
+        revealEls.forEach(function (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top > viewportThreshold) {
+            el.classList.add("reveal-pending");
+            pendingEls.push(el);
+          }
+        });
+
+        if (pendingEls.length > 0) {
+          const revealObserver = new IntersectionObserver(
+            function (entries, observer) {
+              let batchIndex = 0;
+              entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                const el = entry.target;
+                el.style.transitionDelay = Math.min(batchIndex * 65, 260) + "ms";
+                el.classList.add("is-revealed");
+                observer.unobserve(el);
+                batchIndex += 1;
+              });
+            },
+            { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
+          );
+
+          pendingEls.forEach(function (el) {
+            revealObserver.observe(el);
+          });
+        }
+      }
+
+      /* Lightbox accesible para certificados */
+      const lightbox = document.getElementById("cert-lightbox");
+      const lightboxImg = document.getElementById("lightbox-image");
+      const lightboxCaption = document.getElementById("lightbox-caption");
+      const lightboxExternal = document.getElementById("lightbox-external");
+      const lightboxClose = document.getElementById("lightbox-close");
+      const certMediaLinks = Array.from(document.querySelectorAll(".cert-media-link"));
+
+      if (
+        lightbox &&
+        typeof lightbox.showModal === "function" &&
+        lightboxImg &&
+        lightboxCaption &&
+        lightboxExternal &&
+        lightboxClose
+      ) {
+        let lastTrigger = null;
+
+        certMediaLinks.forEach(function (link) {
+          link.addEventListener("click", function (event) {
+            event.preventDefault();
+            const href = link.getAttribute("href");
+            const img = link.querySelector("img");
+            const title = link.getAttribute("data-lightbox-title") || (img ? img.alt : "Certificado");
+            if (!href) return;
+
+            lastTrigger = link;
+            lightboxImg.src = href;
+            lightboxImg.alt = img ? img.alt : title;
+            lightboxCaption.textContent = title;
+            lightboxExternal.href = href;
+            lightbox.showModal();
+          });
+        });
+
+        function closeLightbox() {
+          if (lightbox.open) {
+            lightbox.close();
+          }
+        }
+
+        lightboxClose.addEventListener("click", closeLightbox);
+
+        lightbox.addEventListener("click", function (event) {
+          if (event.target === lightbox) {
+            closeLightbox();
+          }
+        });
+
+        lightbox.addEventListener("close", function () {
+          lightboxImg.src = "";
+          if (lastTrigger) {
+            lastTrigger.focus();
+            lastTrigger = null;
+          }
+        });
+      }
+
+      /* Copia de correo al portapapeles */
       const copyBtn = document.getElementById("copy-email-btn");
       const feedback = document.getElementById("copy-feedback");
 
