@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="page-type" content="tech">
   <meta name="site-kind" content="tech">
-  <meta name="theme-color" content="#0C0D0F">
+  <meta name="theme-color" content="#06070A">
   <title>Eduardo Ugarte Álvarez: Robótica industrial, automatización e IA</title>
   <meta name="description" content="Soy Eduardo Ugarte Álvarez, graduado en Ingeniería Robótica, estudiante del Máster en Robótica y Automatización en la UPM y actualmente en prácticas en Siemens Digital Industries tras mi etapa en BSP Sistemas Europa.">
   <meta name="author" content="Eduardo Ugarte Álvarez">
@@ -21,11 +21,11 @@
   <meta name="twitter:description" content="Robótica industrial, automatización, PLCs, visión artificial e IA.">
   <meta name="twitter:image" content="assets/nasa-space-apps-2026.jpg">
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230C0D0F'/%3E%3Crect x='3' y='3' width='58' height='58' rx='6' fill='none' stroke='%23D97E38' stroke-opacity='0.7' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='500' font-size='25' letter-spacing='-1' fill='%23F2F0EC'%3EEU%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2306070A'/%3E%3Crect x='3' y='3' width='58' height='58' rx='6' fill='none' stroke='%23E08A3C' stroke-opacity='0.78' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='600' font-size='25' letter-spacing='-1' fill='%23F5F4F0'%3EEU%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
 
   <script>
     (function () {
@@ -34,37 +34,43 @@
         var root = document.documentElement;
         root.classList.add('m-enter');
         window.setTimeout(function () {
+          root.classList.add('is-entered');
           root.classList.add('m-enter-done');
-        }, 700);
+        }, 900);
       }
     })();
   </script>
 
   <style>
     :root {
-      /* Superficies y contraste (Apple Dark Mode hierarchy) */
-      --g-main: #0B0C0E;
-      --g-alt: #111317;
-      --surface: #16181D;
-      --surface-elevated: #1D2027;
-      --chrome: rgba(11, 12, 14, 0.72);
-      --chrome-scrolled: rgba(11, 12, 14, 0.88);
+      /* Superficies oscuras estilo estudio de motion design */
+      --g-main: #06070A;
+      --g-alt: #0B0D12;
+      --surface: #11141C;
+      --surface-elevated: #171B26;
+      --chrome: rgba(6, 7, 10, 0.72);
+      --chrome-scrolled: rgba(6, 7, 10, 0.88);
       --ink: #F5F4F0;
-      --ink-soft: #C7C5BE;
-      --muted: #989690;
-      --accent: #D97E38;
-      --accent-hover: #EC9854;
-      --accent-soft: rgba(217, 126, 56, 0.14);
-      --accent-line: rgba(217, 126, 56, 0.42);
-      --line: rgba(245, 244, 240, 0.09);
-      --line-strong: rgba(245, 244, 240, 0.2);
-      --highlight-top: inset 0 1px 0 rgba(255, 255, 255, 0.045);
+      --ink-soft: #C4C6CE;
+      --muted: #8C909E;
+
+      /* Acento único industrial mecanizado */
+      --accent: #E08A3C;
+      --accent-hover: #F2A45A;
+      --accent-soft: rgba(224, 138, 60, 0.14);
+      --accent-line: rgba(224, 138, 60, 0.44);
+
+      /* Líneas, rejilla y brillo especular */
+      --line: rgba(245, 244, 240, 0.085);
+      --line-strong: rgba(245, 244, 240, 0.19);
+      --grid-line: rgba(245, 244, 240, 0.042);
+      --highlight-top: inset 0 1px 0 rgba(255, 255, 255, 0.055);
 
       /* Tipografía */
       --font-display: "Bricolage Grotesque", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
-      /* Escala modular de espaciado (8pt grid) */
+      /* Escala de espaciado (8pt grid) */
       --space-1: 4px;
       --space-2: 8px;
       --space-3: 12px;
@@ -77,23 +83,24 @@
       --space-14: 56px;
       --space-16: 64px;
 
-      /* Radios continuos estilo Apple */
+      /* Radios */
       --r-sm: 8px;
       --r-md: 12px;
       --r-lg: 16px;
       --r-pill: 999px;
 
-      /* Layout guides y áreas seguras */
+      /* Layout guides y safe areas */
       --nav: 68px;
       --gut: clamp(20px, 5vw, 64px);
       --wrap-max: 1120px;
       --readable: 60ch;
       --section-py: clamp(72px, 8.5vw, 112px);
 
-      /* Movimiento */
+      /* Curvas de movimiento */
       --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
       --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
-      --m-in: 180ms;
+      --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+      --m-in: 190ms;
       --m-out: 140ms;
       --m-press: 90ms;
     }
@@ -123,7 +130,7 @@
     }
 
     ::selection {
-      background: rgba(217, 126, 56, 0.34);
+      background: rgba(224, 138, 60, 0.34);
       color: var(--ink);
     }
 
@@ -143,7 +150,7 @@
     }
 
     ::-webkit-scrollbar-thumb:hover {
-      background: rgba(217, 126, 56, 0.55);
+      background: rgba(224, 138, 60, 0.6);
     }
 
     a {
@@ -169,6 +176,18 @@
       border-radius: 4px;
     }
 
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
     /* Layout guide principal respetando safe areas */
     .wrap {
       width: min(
@@ -176,6 +195,8 @@
         var(--wrap-max)
       );
       margin-inline: auto;
+      position: relative;
+      z-index: 1;
     }
 
     .grid-12 {
@@ -190,6 +211,69 @@
 
     .ground-alt {
       background-color: var(--g-alt);
+    }
+
+    /* Técnica affectUI: Grid Background a la deriva con máscara radial */
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+      -webkit-mask-image: radial-gradient(ellipse 78% 72% at 50% 42%, #000 18%, transparent 100%);
+      mask-image: radial-gradient(ellipse 78% 72% at 50% 42%, #000 18%, transparent 100%);
+    }
+
+    .grid-bg::before {
+      content: "";
+      position: absolute;
+      inset: -48px;
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 48px 48px;
+      animation: grid-drift 22s linear infinite;
+      will-change: transform;
+    }
+
+    @keyframes grid-drift {
+      from {
+        transform: translate3d(0, 0, 0);
+      }
+      to {
+        transform: translate3d(-48px, 48px, 0);
+      }
+    }
+
+    /* Superficie reactiva al puntero (specular edge glow, cero inclinación 3D) */
+    .spot-surface {
+      position: relative;
+      overflow: hidden;
+      --mx: 50%;
+      --my: 0%;
+      --spot-alpha: 0;
+    }
+
+    .spot-surface::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: inherit;
+      opacity: var(--spot-alpha);
+      background: radial-gradient(
+        420px circle at var(--mx) var(--my),
+        rgba(224, 138, 60, 0.085),
+        rgba(94, 128, 163, 0.03) 42%,
+        transparent 72%
+      );
+      transition: opacity 280ms var(--ease);
+      z-index: 0;
+    }
+
+    .spot-surface > * {
+      position: relative;
+      z-index: 1;
     }
 
     /* Controles e hipervínculos */
@@ -243,6 +327,8 @@
     }
 
     .btn {
+      position: relative;
+      overflow: hidden;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -276,8 +362,25 @@
     .btn--primary {
       background-color: var(--accent);
       border-color: var(--accent);
-      color: #0B0C0E;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      color: #06070A;
+      font-weight: 600;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 8px 24px rgba(224, 138, 60, 0.16);
+    }
+
+    /* Destello sutil (shimmer sweep de affectUI) en el botón primario */
+    .btn--primary::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      transform: translateX(-110%) skewX(-18deg);
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.34) 50%,
+        transparent 100%
+      );
+      pointer-events: none;
+      transition: transform 620ms var(--ease-enter);
     }
 
     .btn--secondary {
@@ -296,6 +399,11 @@
       .btn--primary:hover {
         background-color: var(--accent-hover);
         border-color: var(--accent-hover);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 10px 28px rgba(224, 138, 60, 0.25);
+      }
+
+      .btn--primary:hover::after {
+        transform: translateX(120%) skewX(-18deg);
       }
 
       .btn--secondary:hover {
@@ -322,7 +430,7 @@
       z-index: 200;
       padding: 10px 16px;
       background: var(--accent);
-      color: #0B0C0E;
+      color: #06070A;
       font-weight: 600;
       font-size: 0.9rem;
       text-decoration: none;
@@ -333,7 +441,7 @@
       left: max(var(--gut), env(safe-area-inset-left, 0px));
     }
 
-    /* Barra superior translúcida con scroll-edge effect */
+    /* Barra superior translúcida con scroll progress hairline e indicador compartido */
     .site-header {
       position: fixed;
       inset: 0 0 auto 0;
@@ -344,12 +452,26 @@
       backdrop-filter: saturate(180%) blur(20px);
       -webkit-backdrop-filter: saturate(180%) blur(20px);
       border-bottom: 1px solid transparent;
-      transition: background-color 200ms var(--ease), border-color 200ms var(--ease);
+      transition: background-color 220ms var(--ease), border-color 220ms var(--ease);
     }
 
     .site-header.is-scrolled {
       background-color: var(--chrome-scrolled);
       border-bottom-color: var(--line);
+    }
+
+    .scroll-progress {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent) 0%, #F2C088 65%, #5E80A3 100%);
+      transform-origin: left center;
+      transform: scaleX(0);
+      pointer-events: none;
+      will-change: transform;
+      opacity: 0.9;
     }
 
     .nav-wrap {
@@ -383,19 +505,21 @@
       height: 32px;
       border-radius: var(--r-sm);
       border: 1px solid var(--accent-line);
-      background-color: rgba(217, 126, 56, 0.1);
+      background-color: rgba(224, 138, 60, 0.11);
       color: var(--accent-hover);
       font-family: var(--font-display);
       font-size: 0.8125rem;
-      font-weight: 600;
+      font-weight: 700;
       letter-spacing: -0.02em;
-      transition: border-color var(--m-out) var(--ease), background-color var(--m-out) var(--ease);
+      box-shadow: var(--highlight-top);
+      transition: border-color var(--m-out) var(--ease), background-color var(--m-out) var(--ease), transform var(--m-out) var(--ease);
     }
 
     @media (hover: hover) and (pointer: fine) {
       .brand:hover .brand-mark {
         border-color: var(--accent);
         background-color: var(--accent-soft);
+        transform: scale(1.04);
       }
     }
 
@@ -406,12 +530,28 @@
     }
 
     .nav-links {
+      position: relative;
       display: flex;
       align-items: center;
       gap: var(--space-5);
       list-style: none;
       margin: 0;
       padding: 0;
+    }
+
+    .nav-indicator {
+      position: absolute;
+      left: 0;
+      bottom: 8px;
+      height: 2px;
+      width: 0;
+      border-radius: var(--r-pill);
+      background: var(--accent);
+      opacity: 0;
+      transform: translate3d(0, 0, 0);
+      pointer-events: none;
+      will-change: transform, width, opacity;
+      transition: opacity 200ms var(--ease);
     }
 
     .nav-links a {
@@ -427,28 +567,9 @@
       transition: color var(--m-out) var(--ease);
     }
 
-    .nav-links a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 8px;
-      height: 1.5px;
-      border-radius: var(--r-pill);
-      background: var(--ink);
-      transform: scaleX(0);
-      transform-origin: center;
-      transition: transform var(--m-out) var(--ease);
-    }
-
     @media (hover: hover) and (pointer: fine) {
       .nav-links a:hover {
         color: var(--ink);
-      }
-
-      .nav-links a:hover::after {
-        transform: scaleX(1);
-        transition-duration: var(--m-in);
       }
     }
 
@@ -456,9 +577,15 @@
       color: var(--ink);
     }
 
-    .nav-links a[aria-current="true"]::after {
+    .nav-links.no-indicator a[aria-current="true"]::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 8px;
+      height: 2px;
+      border-radius: var(--r-pill);
       background: var(--accent);
-      transform: scaleX(1);
     }
 
     .nav-contact-mobile {
@@ -526,17 +653,24 @@
       line-height: 1.6;
     }
 
-    /* Hero: jerarquía clara, sin gráfico decorativo ni espacio vacío forzado */
+    /* Hero: composición oscura con Grid Background y banda óptica Fluted Glass */
     .hero {
-      padding-top: calc(var(--nav) + env(safe-area-inset-top, 0px) + clamp(40px, 6vw, 72px));
-      padding-bottom: clamp(56px, 7vw, 88px);
+      padding-top: calc(var(--nav) + env(safe-area-inset-top, 0px) + clamp(36px, 5vw, 64px));
+      padding-bottom: clamp(44px, 5.5vw, 68px);
       position: relative;
-      background-image: radial-gradient(
-        ellipse 60% 48% at 14% 0%,
-        rgba(217, 126, 56, 0.085) 0%,
-        rgba(217, 126, 56, 0.03) 42%,
-        transparent 100%
-      );
+      overflow: hidden;
+      background-image:
+        radial-gradient(
+          ellipse 56% 42% at 14% 4%,
+          rgba(224, 138, 60, 0.095) 0%,
+          rgba(224, 138, 60, 0.025) 45%,
+          transparent 100%
+        ),
+        radial-gradient(
+          ellipse 48% 36% at 86% 24%,
+          rgba(94, 128, 163, 0.075) 0%,
+          transparent 75%
+        );
     }
 
     .hero-grid {
@@ -567,6 +701,7 @@
     }
 
     .hero-status-dot {
+      position: relative;
       width: 7px;
       height: 7px;
       border-radius: var(--r-pill);
@@ -574,14 +709,52 @@
       flex-shrink: 0;
     }
 
+    .hero-status-dot::after {
+      content: "";
+      position: absolute;
+      inset: -3px;
+      border-radius: inherit;
+      background: var(--accent);
+      opacity: 0.38;
+      animation: status-ping 2.8s var(--ease-enter) infinite;
+    }
+
+    @keyframes status-ping {
+      0% { transform: scale(0.9); opacity: 0.48; }
+      70%, 100% { transform: scale(2.1); opacity: 0; }
+    }
+
     .hero h1 {
       margin: 0;
       font-family: var(--font-display);
-      font-weight: 600;
-      font-size: clamp(2.5rem, 4.8vw, 3.85rem);
-      line-height: 1.04;
-      letter-spacing: -0.036em;
+      font-weight: 700;
+      font-size: clamp(2.55rem, 5vw, 4rem);
+      line-height: 1.03;
+      letter-spacing: -0.038em;
       color: var(--ink);
+    }
+
+    /* Técnica affectUI: Text Reveal palabra a palabra desde desenfoque */
+    .tr-word {
+      display: inline-block;
+      will-change: transform, opacity, filter;
+    }
+
+    html.m-enter:not(.m-enter-done):not(.is-entered) .tr-word {
+      opacity: 0;
+      transform: translateY(12px);
+      filter: blur(8px);
+    }
+
+    html.is-entered .tr-word {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+      transition:
+        opacity 640ms var(--ease-enter),
+        transform 640ms var(--ease-enter),
+        filter 640ms var(--ease-enter);
+      transition-delay: calc(60ms + var(--wi, 0) * 55ms);
     }
 
     .hero-lead {
@@ -633,13 +806,13 @@
       padding-left: var(--space-1);
     }
 
-    /* Panel de perfil como Inset Grouped List (Apple HIG) */
+    /* Panel de perfil */
     .hero-panel {
       grid-column: span 5;
       background-color: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--r-lg);
-      box-shadow: var(--highlight-top);
+      box-shadow: var(--highlight-top), 0 18px 48px rgba(0, 0, 0, 0.36);
       padding: var(--space-2) var(--space-6);
       margin-top: var(--space-2);
     }
@@ -683,7 +856,71 @@
       font-weight: 400;
     }
 
-    /* Entrada del hero una sola vez al cargar */
+    /* Pieza insignia del vídeo de referencia: Banda óptica Fluted Glass */
+    .kinetic-horizon {
+      position: relative;
+      margin-top: clamp(36px, 4.5vw, 52px);
+      width: 100%;
+      height: 108px;
+      border-radius: var(--r-lg);
+      border: 1px solid var(--line);
+      background-color: #080A0F;
+      box-shadow: var(--highlight-top), 0 20px 44px rgba(0, 0, 0, 0.44);
+      overflow: hidden;
+    }
+
+    .kinetic-horizon canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .kinetic-horizon::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: inherit;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 -18px 34px rgba(6, 7, 10, 0.5);
+    }
+
+    .horizon-toggle {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: var(--r-pill);
+      border: 1px solid rgba(245, 244, 240, 0.16);
+      background-color: rgba(6, 7, 10, 0.68);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--ink-soft);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color var(--m-out) var(--ease), color var(--m-out) var(--ease), background-color var(--m-out) var(--ease);
+    }
+
+    .horizon-toggle:hover {
+      color: var(--ink);
+      border-color: var(--accent-line);
+      background-color: rgba(17, 20, 28, 0.85);
+    }
+
+    .horizon-toggle svg {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+    }
+
+    /* Coreografía de entrada única en el hero (sin fade-in genérico al hacer scroll) */
     html.m-enter:not(.m-enter-done):not(.is-entered) .hero-enter-item {
       opacity: 0;
       transform: translateY(14px);
@@ -696,19 +933,71 @@
     }
 
     html.is-entered .hero-enter-item.d-1 { transition-delay: 40ms; }
-    html.is-entered .hero-enter-item.d-2 { transition-delay: 100ms; }
-    html.is-entered .hero-enter-item.d-3 { transition-delay: 160ms; }
-    html.is-entered .hero-enter-item.d-4 { transition-delay: 220ms; }
+    html.is-entered .hero-enter-item.d-2 { transition-delay: 140ms; }
+    html.is-entered .hero-enter-item.d-3 { transition-delay: 220ms; }
+    html.is-entered .hero-enter-item.d-4 { transition-delay: 300ms; }
 
     html.m-enter:not(.m-enter-done):not(.is-entered) .hero-panel {
       opacity: 0;
-      transform: translateY(12px);
+      transform: translateY(14px);
     }
 
     html.is-entered .hero-panel {
       opacity: 1;
       transform: translateY(0);
-      transition: opacity 720ms var(--ease-enter) 140ms, transform 720ms var(--ease-enter) 140ms;
+      transition: opacity 680ms var(--ease-enter) 180ms, transform 680ms var(--ease-enter) 180ms;
+    }
+
+    html.m-enter:not(.m-enter-done):not(.is-entered) .hero-panel .spec-row {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    html.is-entered .hero-panel .spec-row {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 480ms var(--ease-enter), transform 480ms var(--ease-enter);
+      transition-delay: calc(220ms + var(--ri, 0) * 45ms);
+    }
+
+    html.m-enter:not(.m-enter-done):not(.is-entered) .kinetic-horizon {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    html.is-entered .kinetic-horizon {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 780ms var(--ease-enter) 280ms, transform 780ms var(--ease-enter) 280ms;
+    }
+
+    /* Técnica affectUI: Number Ticker (odómetro vertical de dígitos) */
+    .ticker {
+      display: inline-flex;
+      align-items: baseline;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.15;
+    }
+
+    .ticker-window {
+      display: inline-block;
+      height: 1.15em;
+      overflow: hidden;
+      vertical-align: -0.16em;
+    }
+
+    .ticker-strip {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15em;
+      transform: translate3d(0, 0, 0);
+      will-change: transform;
+    }
+
+    .ticker-strip span {
+      display: block;
+      height: 1.15em;
+      text-align: center;
     }
 
     /* Experiencia: eje vertical 4 + 8 consistente */
@@ -813,8 +1102,9 @@
       background: var(--accent);
     }
 
-    /* Proyectos: Segmented Control estilo Apple HIG */
+    /* Proyectos: Segmented Control con indicador deslizante compartido (layout morph) */
     .filter-bar {
+      position: relative;
       display: inline-flex;
       flex-wrap: wrap;
       gap: var(--space-1);
@@ -827,8 +1117,27 @@
       max-width: 100%;
     }
 
+    .filter-indicator {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 0;
+      border-radius: var(--r-sm);
+      background-color: var(--surface-elevated);
+      border: 1px solid var(--line-strong);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.42), var(--highlight-top);
+      pointer-events: none;
+      opacity: 0;
+      transform: translate3d(0, 0, 0);
+      will-change: transform, width, height;
+      transition: opacity 180ms var(--ease);
+      z-index: 0;
+    }
+
     .filter-btn {
       position: relative;
+      z-index: 1;
       min-height: 44px;
       padding: 8px 16px;
       border: 1px solid transparent;
@@ -841,11 +1150,7 @@
       line-height: 1.2;
       cursor: pointer;
       font-variant-numeric: tabular-nums;
-      transition:
-        color var(--m-out) var(--ease),
-        background-color var(--m-out) var(--ease),
-        border-color var(--m-out) var(--ease),
-        box-shadow var(--m-out) var(--ease);
+      transition: color var(--m-out) var(--ease);
     }
 
     @media (hover: hover) and (pointer: fine) {
@@ -856,8 +1161,11 @@
 
     .filter-btn[aria-pressed="true"] {
       color: var(--ink);
+    }
+
+    .filter-bar.no-indicator .filter-btn[aria-pressed="true"] {
       background-color: var(--surface-elevated);
-      border-color: var(--line);
+      border-color: var(--line-strong);
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35), var(--highlight-top);
     }
 
@@ -882,6 +1190,22 @@
 
     .project-item[hidden] {
       display: none !important;
+    }
+
+    .project-item.is-filter-enter {
+      animation: filter-enter 420ms var(--ease-enter) both;
+      animation-delay: calc(var(--fi, 0) * 45ms);
+    }
+
+    @keyframes filter-enter {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     /* Casos editoriales destacados (IGNIS-SI y Constelación Lambda) */
@@ -999,7 +1323,7 @@
       overflow: hidden;
       border: 1px solid var(--line);
       background-color: var(--surface);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
     }
 
     .media-frame.ratio-3-2 {
@@ -1008,6 +1332,10 @@
 
     .media-frame.ratio-4-3 {
       aspect-ratio: 4 / 3;
+    }
+
+    .media-frame.ratio-16-9 {
+      aspect-ratio: 16 / 9;
     }
 
     .media-frame img {
@@ -1036,7 +1364,7 @@
       transform: scale(1);
     }
 
-    /* Caso editorial con galería (Hack the Factory): alineado al eje 4 + 8 */
+    /* Caso editorial con galería (Hack the Factory) */
     .case-band {
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -1074,10 +1402,6 @@
       display: block;
     }
 
-    .media-frame.ratio-16-9 {
-      aspect-ratio: 16 / 9;
-    }
-
     .media-frame--link {
       display: block;
       text-decoration: none;
@@ -1095,7 +1419,7 @@
       }
 
       .media-frame--link:hover img {
-        transform: scale(1.02);
+        transform: scale(1.025);
       }
     }
 
@@ -1190,7 +1514,7 @@
       margin: 0;
     }
 
-    /* Formación e idiomas: split 4 + 8 con Inset Grouped Container */
+    /* Formación e idiomas: split 4 + 8 */
     .split-layout {
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -1312,7 +1636,7 @@
       white-space: nowrap;
     }
 
-    /* Certificados: sistema unificado de tarjetas agrupadas */
+    /* Certificados */
     .cert-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1574,16 +1898,18 @@
       max-width: var(--readable);
     }
 
-    /* Cierre y contacto: eje 4 + 8 con Inset Grouped Container */
+    /* Cierre y contacto: con Grid Background sutil */
     .closing {
+      position: relative;
+      overflow: hidden;
       padding-top: var(--section-py);
       padding-bottom: calc(clamp(40px, 5vw, 64px) + env(safe-area-inset-bottom, 0px));
       background-color: var(--g-main);
       border-top: 1px solid var(--line);
       background-image: radial-gradient(
         ellipse 52% 45% at 12% 30%,
-        rgba(217, 126, 56, 0.065) 0%,
-        rgba(217, 126, 56, 0.02) 45%,
+        rgba(224, 138, 60, 0.07) 0%,
+        rgba(224, 138, 60, 0.02) 45%,
         transparent 100%
       );
     }
@@ -1626,6 +1952,7 @@
       font-size: 0.875rem;
       font-weight: 500;
       color: var(--accent-hover);
+      transition: opacity 220ms var(--ease);
     }
 
     .closing-channels {
@@ -1734,6 +2061,12 @@
       flex-shrink: 0;
     }
 
+    .channel-action.is-copied {
+      border-color: var(--accent-line);
+      background-color: var(--accent-soft);
+      color: var(--accent-hover);
+    }
+
     .footer-meta {
       padding-top: var(--space-6);
       border-top: 1px solid var(--line);
@@ -1746,7 +2079,7 @@
       font-size: 0.875rem;
     }
 
-    /* Lightbox modal sheet estilo Apple HIG */
+    /* Lightbox modal sheet accesible con transición suave */
     .lightbox-dialog {
       padding: 0;
       border: 1px solid var(--line-strong);
@@ -1755,14 +2088,38 @@
       color: var(--ink);
       max-width: min(920px, 92vw);
       max-height: 90vh;
-      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.72), var(--highlight-top);
+      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.78), var(--highlight-top);
       overflow: hidden;
     }
 
+    .lightbox-dialog[open] {
+      animation: dialog-in 260ms var(--ease-enter) both;
+    }
+
     .lightbox-dialog::backdrop {
-      background: rgba(6, 7, 9, 0.78);
+      background: rgba(6, 7, 10, 0.8);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
+    }
+
+    .lightbox-dialog[open]::backdrop {
+      animation: backdrop-in 240ms var(--ease) both;
+    }
+
+    @keyframes dialog-in {
+      from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes backdrop-in {
+      from { opacity: 0; }
+      to { opacity: 1; }
     }
 
     .lightbox-bar {
@@ -1892,6 +2249,10 @@
         gap: var(--space-3);
       }
 
+      .nav-indicator {
+        display: none;
+      }
+
       .nav-links {
         position: fixed;
         top: calc(var(--nav) + env(safe-area-inset-top, 0px));
@@ -1902,7 +2263,7 @@
         align-items: stretch;
         gap: 0;
         padding: var(--space-3) max(var(--gut), env(safe-area-inset-right, 0px)) calc(var(--space-8) + env(safe-area-inset-bottom, 0px)) max(var(--gut), env(safe-area-inset-left, 0px));
-        background-color: rgba(11, 12, 14, 0.94);
+        background-color: rgba(6, 7, 10, 0.96);
         backdrop-filter: saturate(180%) blur(20px);
         -webkit-backdrop-filter: saturate(180%) blur(20px);
         border-top: 1px solid var(--line);
@@ -1924,10 +2285,6 @@
         font-size: 1.08rem;
         color: var(--ink);
       }
-
-      .nav-links a::after {
-        display: none;
-      }
     }
 
     @media (max-width: 680px) {
@@ -1937,6 +2294,16 @@
       .lang-inline,
       .spec-list {
         grid-template-columns: 1fr;
+      }
+
+      .kinetic-horizon {
+        height: 74px;
+      }
+
+      .horizon-toggle {
+        top: 8px;
+        right: 8px;
+        padding: 0 12px;
       }
 
       .spec-row {
@@ -1999,6 +2366,17 @@
         animation-duration: 0.01ms !important;
       }
 
+      .grid-bg::before,
+      .hero-status-dot::after {
+        animation: none !important;
+      }
+
+      .tr-word {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+      }
+
       .media-frame[data-develop] img {
         filter: none !important;
         transform: none !important;
@@ -2018,7 +2396,7 @@
 
       <div class="nav-right">
         <nav aria-label="Navegación principal">
-          <ul id="menu-principal" class="nav-links">
+          <ul id="menu-principal" class="nav-links no-indicator">
             <li><a href="#perfil">Sobre mí</a></li>
             <li><a href="#experiencia">Experiencia</a></li>
             <li><a href="#proyectos">Proyectos</a></li>
@@ -2026,6 +2404,7 @@
             <li><a href="#certificados">Certificados</a></li>
             <li><a href="#herramientas">Herramientas</a></li>
             <li class="nav-contact-mobile"><a href="#contacto">Contacto</a></li>
+            <li class="nav-indicator" id="nav-indicator" aria-hidden="true"></li>
           </ul>
         </nav>
 
@@ -2046,11 +2425,13 @@
         </button>
       </div>
     </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main id="contenido-principal">
     <!-- Hero / Sobre mí -->
     <section id="perfil" class="hero ground-main" data-enter>
+      <div class="grid-bg" aria-hidden="true"></div>
       <div class="wrap">
         <div class="grid-12 hero-grid">
           <div class="hero-main">
@@ -2059,9 +2440,9 @@
               <span>En prácticas en Siemens Digital Industries, Madrid</span>
             </p>
 
-            <h1 class="hero-enter-item d-2">Eduardo Ugarte Álvarez</h1>
+            <h1 data-text-reveal>Eduardo Ugarte Álvarez</h1>
 
-            <p class="hero-lead hero-enter-item d-3">
+            <p class="hero-lead hero-enter-item d-2">
               Graduado en Ingeniería Robótica, estudiante del Máster en Robótica y Automatización en la UPM y en prácticas en Siemens Digital Industries.
             </p>
 
@@ -2118,34 +2499,52 @@
             </div>
           </div>
 
-          <aside class="hero-panel" aria-label="Resumen de perfil">
+          <aside class="hero-panel spot-surface" aria-label="Resumen de perfil">
             <dl class="spec-list">
-              <div class="spec-row">
+              <div class="spec-row" style="--ri: 0">
                 <dt>Ubicación</dt>
                 <dd>Ampuero (Cantabria) y Madrid</dd>
               </div>
-              <div class="spec-row">
+              <div class="spec-row" style="--ri: 1">
                 <dt>Actualidad</dt>
                 <dd>Siemens Digital Industries, <span>Automatización e Industria 4.0</span></dd>
               </div>
-              <div class="spec-row">
+              <div class="spec-row" style="--ri: 2">
                 <dt>Máster</dt>
                 <dd>Robótica y Automatización, <span>UPM (2026 – Presente)</span></dd>
               </div>
-              <div class="spec-row">
+              <div class="spec-row" style="--ri: 3">
                 <dt>Grado</dt>
                 <dd>Ingeniería Robótica, <span>UA (7,45/10, 2021 – 2026)</span></dd>
               </div>
-              <div class="spec-row">
+              <div class="spec-row" style="--ri: 4">
                 <dt>Premios 2026</dt>
                 <dd>NASA Space Apps Madrid <span>(Global Nominees) y Hack the Factory</span></dd>
               </div>
-              <div class="spec-row">
+              <div class="spec-row" style="--ri: 5">
                 <dt>Idiomas</dt>
                 <dd>Castellano nativo e Inglés C1 <span>(Cambridge, jun. 2026)</span></dd>
               </div>
             </dl>
           </aside>
+        </div>
+
+        <!-- Banda óptica de vidrio estriado (fluted glass) reactiva al puntero con interpolación por muelle -->
+        <div class="kinetic-horizon" id="kinetic-horizon">
+          <canvas id="fluted-canvas" aria-hidden="true"></canvas>
+          <button
+            class="horizon-toggle"
+            type="button"
+            id="horizon-toggle"
+            aria-pressed="false"
+            aria-label="Pausar animación de la banda óptica"
+          >
+            <svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+              <rect x="2" y="1.5" width="3" height="9" rx="0.8"></rect>
+              <rect x="7" y="1.5" width="3" height="9" rx="0.8"></rect>
+            </svg>
+            <span id="horizon-toggle-label">Pausar</span>
+          </button>
         </div>
       </div>
     </section>
@@ -2225,7 +2624,8 @@
           </p>
         </div>
 
-        <div class="filter-bar" role="group" aria-label="Filtrar proyectos por categoría">
+        <div class="filter-bar no-indicator" id="filter-bar" role="group" aria-label="Filtrar proyectos por categoría">
+          <span class="filter-indicator" id="filter-indicator" aria-hidden="true"></span>
           <button class="filter-btn" type="button" data-filter="todos" aria-pressed="true">Todos (7)</button>
           <button class="filter-btn" type="button" data-filter="premios" aria-pressed="false">Hackathons y premios (3)</button>
           <button class="filter-btn" type="button" data-filter="master" aria-pressed="false">Máster UPM (2)</button>
@@ -2403,7 +2803,7 @@
         </div>
 
         <div class="projects-grid" id="projects-grid-secondary">
-          <article class="proj-card is-linked project-item" data-category="grado">
+          <article class="proj-card is-linked spot-surface project-item" data-category="grado">
             <div class="case-meta-row">
               <span class="case-badge">TFG, Grupo RoViT</span>
               <span class="case-date">Universidad de Alicante</span>
@@ -2436,7 +2836,7 @@
             </div>
           </article>
 
-          <article class="proj-card m-nolift project-item" data-category="master">
+          <article class="proj-card m-nolift spot-surface project-item" data-category="master">
             <div class="case-meta-row">
               <span class="case-date">Máster UPM</span>
             </div>
@@ -2452,7 +2852,7 @@
             </ul>
           </article>
 
-          <article class="proj-card m-nolift project-item" data-category="master">
+          <article class="proj-card m-nolift spot-surface project-item" data-category="master">
             <div class="case-meta-row">
               <span class="case-date">Máster UPM</span>
             </div>
@@ -2467,7 +2867,7 @@
             </ul>
           </article>
 
-          <article class="proj-card m-nolift project-item" data-category="grado">
+          <article class="proj-card m-nolift spot-surface project-item" data-category="grado">
             <div class="case-meta-row">
               <span class="case-date">Colaboración internacional</span>
             </div>
@@ -2482,7 +2882,7 @@
           </article>
         </div>
 
-        <div class="github-note">
+        <div class="github-note spot-surface">
           <p>
             En mi perfil público de GitHub (<a class="link" href="https://github.com/eduardougartealvarez-sketch" target="_blank" rel="noopener noreferrer">github.com/eduardougartealvarez-sketch</a>) tengo públicos este <a class="link" href="https://github.com/eduardougartealvarez-sketch/portfolio" target="_blank" rel="noopener noreferrer">portfolio</a> y el repositorio <a class="link" href="https://github.com/eduardougartealvarez-sketch/datos" target="_blank" rel="noopener noreferrer">datos</a> (Python). Los repositorios de los trabajos del máster son privados o están alojados en cuentas de compañeros.
           </p>
@@ -2499,7 +2899,7 @@
           </div>
 
           <div class="split-content">
-            <div class="edu-ledger">
+            <div class="edu-ledger spot-surface">
               <article class="edu-row">
                 <div>
                   <h3 class="edu-degree">Máster en Robótica y Automatización</h3>
@@ -2518,7 +2918,7 @@
                 </div>
                 <div class="edu-aside">
                   <span class="edu-date">2021 – 2026</span>
-                  <span class="edu-grade">Nota media: 7,45/10</span>
+                  <span class="edu-grade">Nota media: <span data-ticker="7,45">7,45</span>/10</span>
                 </div>
               </article>
 
@@ -2561,7 +2961,7 @@
         </div>
 
         <div class="cert-grid">
-          <article class="cert-card" data-cert="nasa-space-apps">
+          <article class="cert-card spot-surface" data-cert="nasa-space-apps">
             <div class="cert-top">
               <a
                 class="cert-media-link"
@@ -2605,7 +3005,7 @@
             </div>
           </article>
 
-          <article class="cert-card" data-cert="tia-pro1">
+          <article class="cert-card spot-surface" data-cert="tia-pro1">
             <div class="cert-top">
               <a
                 class="cert-media-link"
@@ -2649,7 +3049,7 @@
             </div>
           </article>
 
-          <article class="cert-card" data-cert="aesa-a1a3">
+          <article class="cert-card spot-surface" data-cert="aesa-a1a3">
             <div class="cert-top">
               <a
                 class="cert-media-link"
@@ -2694,7 +3094,7 @@
           </article>
         </div>
 
-        <article class="cert-ledger-row" data-cert="cambridge-c1">
+        <article class="cert-ledger-row spot-surface" data-cert="cambridge-c1">
           <div>
             <div class="cert-meta">
               <span class="cert-scope">Idiomas, Nivel C1</span>
@@ -2708,19 +3108,19 @@
             <dl class="cert-scores" aria-label="Puntuaciones Cambridge C1">
               <div class="cert-score-item">
                 <dt>Reading</dt>
-                <dd>201</dd>
+                <dd><span data-ticker="201">201</span></dd>
               </div>
               <div class="cert-score-item">
                 <dt>Listening</dt>
-                <dd>197</dd>
+                <dd><span data-ticker="197">197</span></dd>
               </div>
               <div class="cert-score-item">
                 <dt>Speaking</dt>
-                <dd>196</dd>
+                <dd><span data-ticker="196">196</span></dd>
               </div>
               <div class="cert-score-item cert-score-item--overall">
                 <dt>Overall</dt>
-                <dd>191</dd>
+                <dd><span data-ticker="191">191</span></dd>
               </div>
             </dl>
           </div>
@@ -2788,6 +3188,7 @@
 
   <!-- Cierre y footer unificados -->
   <footer id="contacto" class="closing">
+    <div class="grid-bg" aria-hidden="true"></div>
     <div class="wrap">
       <div class="closing-grid">
         <div class="closing-copy">
@@ -2798,7 +3199,7 @@
           <div class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></div>
         </div>
 
-        <div class="closing-channels">
+        <div class="closing-channels spot-surface">
           <div class="channel-row">
             <a class="channel-link" href="mailto:eduardougartealvarez@gmail.com">
               <span class="channel-label">Correo electrónico</span>
@@ -2890,8 +3291,60 @@
       var root = document.documentElement;
       var prefersReducedMotion =
         window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var canHover =
+        window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-      /* Entrada única del hero en carga */
+      /* Pequeño interpolador de muelle críticamente amortiguado (inspirado en franciscop/ola) */
+      function createSpring(initial, stiffness, damping) {
+        var value = initial;
+        var target = initial;
+        var velocity = 0;
+        var k = stiffness || 160;
+        var d = damping || 24;
+        return {
+          get: function () { return value; },
+          getTarget: function () { return target; },
+          getVelocity: function () { return velocity; },
+          set: function (next) { target = next; },
+          snap: function (next) { value = target = next; velocity = 0; },
+          step: function (dt) {
+            var clamped = Math.min(Math.max(dt, 0.001), 0.05);
+            var force = (target - value) * k;
+            velocity = (velocity + force * clamped) * Math.exp(-d * clamped);
+            value += velocity * clamped;
+            if (Math.abs(target - value) < 0.0005 && Math.abs(velocity) < 0.0005) {
+              value = target;
+              velocity = 0;
+              return true;
+            }
+            return false;
+          }
+        };
+      }
+
+      /* Técnica affectUI: Text Reveal palabra a palabra en el titular principal */
+      var revealTitle = document.querySelector('[data-text-reveal]');
+      if (revealTitle && !prefersReducedMotion) {
+        var fullText = revealTitle.textContent.trim();
+        revealTitle.setAttribute('aria-label', fullText);
+        var words = fullText.split(/\s+/);
+        var frag = document.createDocumentFragment();
+        words.forEach(function (word, idx) {
+          var span = document.createElement('span');
+          span.className = 'tr-word';
+          span.setAttribute('aria-hidden', 'true');
+          span.style.setProperty('--wi', String(idx));
+          span.textContent = word;
+          frag.appendChild(span);
+          if (idx < words.length - 1) {
+            frag.appendChild(document.createTextNode(' '));
+          }
+        });
+        revealTitle.textContent = '';
+        revealTitle.appendChild(frag);
+      }
+
+      /* Coreografía de entrada única en carga */
       if (!prefersReducedMotion) {
         window.requestAnimationFrame(function () {
           window.requestAnimationFrame(function () {
@@ -2899,17 +3352,37 @@
             root.classList.add('m-enter-done');
           });
         });
+      } else {
+        root.classList.add('is-entered');
+        root.classList.add('m-enter-done');
       }
 
-      /* Efecto scroll-edge en la barra superior */
+      /* Barra superior: estado scroll-edge + barra de progreso de scroll */
       var siteHeader = document.getElementById('site-header');
-      if (siteHeader) {
-        function syncHeaderScroll() {
-          siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
+      var scrollProgress = document.getElementById('scroll-progress');
+      var scrollTicking = false;
+
+      function syncHeaderAndProgress() {
+        scrollTicking = false;
+        var y = window.scrollY || window.pageYOffset || 0;
+        if (siteHeader) {
+          siteHeader.classList.toggle('is-scrolled', y > 12);
         }
-        syncHeaderScroll();
-        window.addEventListener('scroll', syncHeaderScroll, { passive: true });
+        if (scrollProgress) {
+          var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+          var ratio = Math.min(1, Math.max(0, y / maxScroll));
+          scrollProgress.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+        }
       }
+
+      syncHeaderAndProgress();
+      window.addEventListener('scroll', function () {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          window.requestAnimationFrame(syncHeaderAndProgress);
+        }
+      }, { passive: true });
+      window.addEventListener('resize', syncHeaderAndProgress, { passive: true });
 
       /* Menú móvil accesible */
       var menuToggle = document.querySelector('.menu-toggle');
@@ -2952,6 +3425,52 @@
         }, { passive: true });
       }
 
+      /* Indicador deslizante compartido (estilo motiondivision/motion) para barra de navegación */
+      var navIndicator = document.getElementById('nav-indicator');
+      var navX = createSpring(0, 260, 26);
+      var navW = createSpring(0, 260, 26);
+      var navAnimId = 0;
+      var navReady = false;
+      var activeNavLink = null;
+
+      function runNavIndicator() {
+        navAnimId = 0;
+        var doneX = navX.step(1 / 60);
+        var doneW = navW.step(1 / 60);
+        if (navIndicator) {
+          navIndicator.style.transform = 'translate3d(' + navX.get().toFixed(2) + 'px, 0, 0)';
+          navIndicator.style.width = Math.max(0, navW.get()).toFixed(2) + 'px';
+        }
+        if (!doneX || !doneW) {
+          navAnimId = window.requestAnimationFrame(runNavIndicator);
+        }
+      }
+
+      function moveNavIndicator(link, instant) {
+        if (!navIndicator || !navList || !link || window.innerWidth <= 860) return;
+        navList.classList.remove('no-indicator');
+        var listRect = navList.getBoundingClientRect();
+        var linkRect = link.getBoundingClientRect();
+        var x = linkRect.left - listRect.left;
+        var w = linkRect.width;
+        if (!w) return;
+        activeNavLink = link;
+        navIndicator.style.opacity = '1';
+        if (instant || !navReady || prefersReducedMotion) {
+          navX.snap(x);
+          navW.snap(w);
+          navIndicator.style.transform = 'translate3d(' + x.toFixed(2) + 'px, 0, 0)';
+          navIndicator.style.width = w.toFixed(2) + 'px';
+          navReady = true;
+        } else {
+          navX.set(x);
+          navW.set(w);
+          if (!navAnimId) {
+            navAnimId = window.requestAnimationFrame(runNavIndicator);
+          }
+        }
+      }
+
       /* Resaltado de sección activa en la barra */
       var sections = Array.from(document.querySelectorAll('main section[id]'));
       if ('IntersectionObserver' in window && sections.length > 0) {
@@ -2961,8 +3480,10 @@
               if (!entry.isIntersecting) return;
               var id = entry.target.getAttribute('id');
               navLinks.forEach(function (link) {
-                if (link.getAttribute('href') === '#' + id) {
+                var isActive = link.getAttribute('href') === '#' + id;
+                if (isActive) {
                   link.setAttribute('aria-current', 'true');
+                  moveNavIndicator(link, false);
                 } else {
                   link.removeAttribute('aria-current');
                 }
@@ -2974,6 +3495,337 @@
 
         sections.forEach(function (section) {
           navObserver.observe(section);
+        });
+      }
+
+      window.addEventListener('resize', function () {
+        if (activeNavLink) {
+          moveNavIndicator(activeNavLink, true);
+        }
+      }, { passive: true });
+
+      if (navLinks.length > 0) {
+        navLinks[0].setAttribute('aria-current', 'true');
+        moveNavIndicator(navLinks[0], true);
+      }
+
+      /* Banda óptica Fluted Glass reactiva al puntero (referencia del vídeo del post) */
+      var horizonWrap = document.getElementById('kinetic-horizon');
+      var flutedCanvas = document.getElementById('fluted-canvas');
+      var horizonToggle = document.getElementById('horizon-toggle');
+      var horizonLabel = document.getElementById('horizon-toggle-label');
+      var heroSection = document.getElementById('perfil');
+
+      if (horizonWrap && flutedCanvas && flutedCanvas.getContext) {
+        var ctx = flutedCanvas.getContext('2d');
+        var cw = 0;
+        var ch = 0;
+        var dpr = 1;
+        var pointerX = createSpring(0.46, 120, 18);
+        var pointerActive = createSpring(0, 140, 22);
+        var phase = 0;
+        var lastTime = 0;
+        var rafId = 0;
+        var isPaused = prefersReducedMotion;
+        var inViewport = true;
+        var pageVisible = !document.hidden;
+
+        function resizeCanvas() {
+          var rect = horizonWrap.getBoundingClientRect();
+          cw = Math.max(1, Math.round(rect.width));
+          ch = Math.max(1, Math.round(rect.height));
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          flutedCanvas.width = Math.round(cw * dpr);
+          flutedCanvas.height = Math.round(ch * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          renderFlutedFrame(phase);
+        }
+
+        function clamp(v, min, max) {
+          return v < min ? min : v > max ? max : v;
+        }
+
+        function renderFlutedFrame(t) {
+          if (!cw || !ch) return;
+          ctx.clearRect(0, 0, cw, ch);
+          ctx.fillStyle = '#07090D';
+          ctx.fillRect(0, 0, cw, ch);
+
+          var pX = pointerX.get();
+          var pAct = pointerActive.get();
+          var fluteWidth = cw < 560 ? 18 : 22;
+          var cols = Math.ceil(cw / fluteWidth);
+
+          for (var i = 0; i < cols; i++) {
+            var x = i * fluteWidth;
+            var u = (i + 0.5) / cols;
+            var dist = u - pX;
+            var lens = Math.exp(-(dist * dist) / 0.032) * (0.45 + 0.55 * pAct);
+
+            /* Refracción escalonada por cada costilla de vidrio */
+            var waveA = Math.sin(u * 9.5 + t * 0.85 + Math.cos(i * 0.42) * 0.35);
+            var waveB = Math.cos(u * 6.2 - t * 0.55 + dist * 5.2);
+            var waveC = Math.sin(u * 14.0 - t * 1.05 + dist * 3.0);
+
+            var amber = clamp(0.18 + 0.48 * Math.pow(Math.max(0, waveA), 2) + 0.52 * lens, 0, 1);
+            var steel = clamp(0.14 + 0.44 * Math.pow(Math.max(0, waveB), 2) + 0.22 * (1 - Math.abs(dist)), 0, 1);
+            var champagne = clamp(0.08 + 0.55 * Math.pow(Math.max(0, waveC), 3) * (0.5 + lens), 0, 1);
+
+            var crest = clamp(0.16 + 0.62 * Math.abs(waveA * 0.55 + waveB * 0.45) + 0.26 * lens, 0.08, 0.94);
+
+            var grad = ctx.createLinearGradient(x, 0, x, ch);
+            var r0 = Math.round(12 + amber * 44 + steel * 22);
+            var g0 = Math.round(14 + amber * 28 + steel * 32);
+            var b0 = Math.round(20 + steel * 48 + amber * 10);
+
+            var r1 = Math.round(28 + amber * 196 + champagne * 30 + steel * 24);
+            var g1 = Math.round(26 + amber * 112 + champagne * 78 + steel * 52);
+            var b1 = Math.round(28 + steel * 118 + amber * 26 + champagne * 24);
+
+            var r2 = Math.round(10 + amber * 92 + steel * 16);
+            var g2 = Math.round(11 + amber * 54 + steel * 22);
+            var b2 = Math.round(15 + steel * 38 + amber * 10);
+
+            var midStop = clamp(0.24 + 0.52 * (0.5 + 0.5 * waveB) - lens * 0.08, 0.14, 0.84);
+
+            grad.addColorStop(0, 'rgba(' + r0 + ',' + g0 + ',' + b0 + ',0.95)');
+            grad.addColorStop(midStop, 'rgba(' + r1 + ',' + g1 + ',' + b1 + ',' + crest.toFixed(3) + ')');
+            grad.addColorStop(1, 'rgba(' + r2 + ',' + g2 + ',' + b2 + ',0.96)');
+
+            ctx.fillStyle = grad;
+            ctx.fillRect(x, 0, fluteWidth, ch);
+
+            /* Borde lateral cilíndrico de cada columna de vidrio estriado */
+            var spec = ctx.createLinearGradient(x, 0, x + fluteWidth, 0);
+            spec.addColorStop(0, 'rgba(255, 255, 255, ' + (0.09 + lens * 0.08).toFixed(3) + ')');
+            spec.addColorStop(0.18, 'rgba(255, 240, 220, ' + (0.03 + champagne * 0.05).toFixed(3) + ')');
+            spec.addColorStop(0.55, 'rgba(6, 7, 10, 0.12)');
+            spec.addColorStop(0.92, 'rgba(6, 7, 10, 0.34)');
+            spec.addColorStop(1, 'rgba(255, 255, 255, 0.04)');
+            ctx.fillStyle = spec;
+            ctx.fillRect(x, 0, fluteWidth, ch);
+          }
+        }
+
+        function syncToggleUI() {
+          if (!horizonToggle || !horizonLabel) return;
+          horizonToggle.setAttribute('aria-pressed', String(isPaused));
+          horizonToggle.setAttribute(
+            'aria-label',
+            isPaused ? 'Reanudar animación de la banda óptica' : 'Pausar animación de la banda óptica'
+          );
+          horizonLabel.textContent = isPaused ? 'Reanudar' : 'Pausar';
+          var svg = horizonToggle.querySelector('svg');
+          if (svg) {
+            if (isPaused) {
+              svg.innerHTML = '<polygon points="2.5,1.5 10.5,6 2.5,10.5"></polygon>';
+            } else {
+              svg.innerHTML = '<rect x="2" y="1.5" width="3" height="9" rx="0.8"></rect><rect x="7" y="1.5" width="3" height="9" rx="0.8"></rect>';
+            }
+          }
+        }
+
+        function loop(now) {
+          rafId = 0;
+          if (!lastTime) lastTime = now;
+          var dt = Math.min((now - lastTime) / 1000, 0.05);
+          lastTime = now;
+
+          pointerX.step(dt);
+          pointerActive.step(dt);
+
+          if (!isPaused) {
+            phase += dt;
+          }
+
+          renderFlutedFrame(phase);
+
+          if (!isPaused && inViewport && pageVisible) {
+            rafId = window.requestAnimationFrame(loop);
+          } else {
+            lastTime = 0;
+          }
+        }
+
+        function startLoop() {
+          if (!rafId && !isPaused && inViewport && pageVisible) {
+            lastTime = 0;
+            rafId = window.requestAnimationFrame(loop);
+          }
+        }
+
+        function stopLoop() {
+          if (rafId) {
+            window.cancelAnimationFrame(rafId);
+            rafId = 0;
+          }
+          lastTime = 0;
+        }
+
+        if (canHover && heroSection) {
+          heroSection.addEventListener('pointermove', function (event) {
+            var rect = horizonWrap.getBoundingClientRect();
+            if (!rect.width) return;
+            var nx = clamp((event.clientX - rect.left) / rect.width, 0, 1);
+            pointerX.set(nx);
+            pointerActive.set(1);
+            if (isPaused) {
+              pointerX.snap(nx);
+              pointerActive.snap(1);
+              renderFlutedFrame(phase);
+            }
+          }, { passive: true });
+
+          heroSection.addEventListener('pointerleave', function () {
+            pointerActive.set(0);
+            if (isPaused) {
+              pointerActive.snap(0);
+              renderFlutedFrame(phase);
+            }
+          }, { passive: true });
+        }
+
+        if (horizonToggle) {
+          horizonToggle.addEventListener('click', function () {
+            isPaused = !isPaused;
+            syncToggleUI();
+            if (isPaused) {
+              stopLoop();
+              renderFlutedFrame(phase);
+            } else {
+              startLoop();
+            }
+          });
+        }
+
+        if ('IntersectionObserver' in window) {
+          var horizonObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              inViewport = entry.isIntersecting;
+              if (inViewport) {
+                startLoop();
+              } else {
+                stopLoop();
+              }
+            });
+          }, { threshold: 0.05 });
+          horizonObserver.observe(horizonWrap);
+        }
+
+        document.addEventListener('visibilitychange', function () {
+          pageVisible = !document.hidden;
+          if (pageVisible) {
+            startLoop();
+          } else {
+            stopLoop();
+          }
+        });
+
+        window.addEventListener('resize', resizeCanvas, { passive: true });
+
+        syncToggleUI();
+        resizeCanvas();
+        if (!isPaused) {
+          startLoop();
+        }
+      }
+
+      /* Técnica affectUI: Number Ticker (odómetro vertical de dígitos) */
+      var tickerEls = Array.from(document.querySelectorAll('[data-ticker]'));
+      if (tickerEls.length > 0 && !prefersReducedMotion && 'IntersectionObserver' in window) {
+        function buildTicker(el) {
+          var raw = el.getAttribute('data-ticker') || el.textContent.trim();
+          el.setAttribute('aria-label', raw);
+          el.classList.add('ticker');
+          var strips = [];
+          var frag = document.createDocumentFragment();
+
+          Array.from(raw).forEach(function (ch) {
+            if (ch >= '0' && ch <= '9') {
+              var targetDigit = ch.charCodeAt(0) - 48;
+              var win = document.createElement('span');
+              win.className = 'ticker-window';
+              win.setAttribute('aria-hidden', 'true');
+              var strip = document.createElement('span');
+              strip.className = 'ticker-strip';
+              for (var d = 0; d <= 10; d++) {
+                var cell = document.createElement('span');
+                cell.textContent = String(d % 10);
+                strip.appendChild(cell);
+              }
+              win.appendChild(strip);
+              frag.appendChild(win);
+              strips.push({ el: strip, target: targetDigit });
+            } else {
+              var sep = document.createElement('span');
+              sep.setAttribute('aria-hidden', 'true');
+              sep.textContent = ch;
+              frag.appendChild(sep);
+            }
+          });
+
+          el.textContent = '';
+          el.appendChild(frag);
+          return strips;
+        }
+
+        function animateTicker(strips, delayMs) {
+          var duration = 880;
+          var startAt = performance.now() + (delayMs || 0);
+
+          function tick(now) {
+            var elapsed = now - startAt;
+            if (elapsed < 0) {
+              window.requestAnimationFrame(tick);
+              return;
+            }
+            var t = Math.min(1, elapsed / duration);
+            var eased = 1 - Math.pow(1 - t, 4);
+            for (var i = 0; i < strips.length; i++) {
+              var s = strips[i];
+              var pos = eased * (s.target + (s.target < 4 ? 10 : 0));
+              var mod = ((pos % 10) + 10) % 10;
+              var offset = t >= 1 ? (s.target / 11) * 100 : (mod / 11) * 100;
+              s.el.style.transform = 'translate3d(0, ' + (-offset).toFixed(3) + '%, 0)';
+            }
+            if (t < 1) {
+              window.requestAnimationFrame(tick);
+            }
+          }
+
+          window.requestAnimationFrame(tick);
+        }
+
+        var tickerObserver = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            obs.unobserve(el);
+            var idx = tickerEls.indexOf(el);
+            var strips = buildTicker(el);
+            animateTicker(strips, Math.max(0, idx % 4) * 75);
+          });
+        }, { threshold: 0.35 });
+
+        tickerEls.forEach(function (el) {
+          tickerObserver.observe(el);
+        });
+      }
+
+      /* Brillo especular reactivo al puntero en superficies interactivas */
+      if (canHover) {
+        var spotSurfaces = Array.from(document.querySelectorAll('.spot-surface'));
+        spotSurfaces.forEach(function (surface) {
+          surface.addEventListener('pointermove', function (event) {
+            var rect = surface.getBoundingClientRect();
+            if (!rect.width || !rect.height) return;
+            surface.style.setProperty('--mx', (event.clientX - rect.left).toFixed(1) + 'px');
+            surface.style.setProperty('--my', (event.clientY - rect.top).toFixed(1) + 'px');
+            surface.style.setProperty('--spot-alpha', '1');
+          }, { passive: true });
+          surface.addEventListener('pointerleave', function () {
+            surface.style.setProperty('--spot-alpha', '0');
+          }, { passive: true });
         });
       }
 
@@ -3002,11 +3854,85 @@
         }
       }
 
-      /* Filtro de proyectos */
+      /* Filtro de proyectos con indicador deslizante compartido y entrada escalonada */
+      var filterBar = document.getElementById('filter-bar');
+      var filterIndicator = document.getElementById('filter-indicator');
       var filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
       var projectItems = Array.from(document.querySelectorAll('.project-item'));
       var showcaseList = document.getElementById('projects-showcase');
       var secondaryGrid = document.getElementById('projects-grid-secondary');
+      var fX = createSpring(0, 300, 28);
+      var fY = createSpring(0, 300, 28);
+      var fW = createSpring(0, 300, 28);
+      var fH = createSpring(0, 300, 28);
+      var fRaf = 0;
+      var fReady = false;
+      var activeFilterBtn = filterButtons[0] || null;
+
+      function runFilterIndicator() {
+        fRaf = 0;
+        var dx = fX.step(1 / 60);
+        var dy = fY.step(1 / 60);
+        var dw = fW.step(1 / 60);
+        var dh = fH.step(1 / 60);
+        if (filterIndicator) {
+          filterIndicator.style.transform =
+            'translate3d(' + fX.get().toFixed(2) + 'px, ' + fY.get().toFixed(2) + 'px, 0)';
+          filterIndicator.style.width = Math.max(0, fW.get()).toFixed(2) + 'px';
+          filterIndicator.style.height = Math.max(0, fH.get()).toFixed(2) + 'px';
+        }
+        if (!dx || !dy || !dw || !dh) {
+          fRaf = window.requestAnimationFrame(runFilterIndicator);
+        }
+      }
+
+      function moveFilterIndicator(btn, instant) {
+        if (!filterBar || !filterIndicator || !btn) return;
+        filterBar.classList.remove('no-indicator');
+        var x = btn.offsetLeft;
+        var y = btn.offsetTop;
+        var w = btn.offsetWidth;
+        var h = btn.offsetHeight;
+        if (!w || !h) return;
+        activeFilterBtn = btn;
+        filterIndicator.style.opacity = '1';
+        if (instant || !fReady || prefersReducedMotion) {
+          fX.snap(x);
+          fY.snap(y);
+          fW.snap(w);
+          fH.snap(h);
+          filterIndicator.style.transform =
+            'translate3d(' + x.toFixed(2) + 'px, ' + y.toFixed(2) + 'px, 0)';
+          filterIndicator.style.width = w.toFixed(2) + 'px';
+          filterIndicator.style.height = h.toFixed(2) + 'px';
+          fReady = true;
+        } else {
+          fX.set(x);
+          fY.set(y);
+          fW.set(w);
+          fH.set(h);
+          if (!fRaf) {
+            fRaf = window.requestAnimationFrame(runFilterIndicator);
+          }
+        }
+      }
+
+      if (activeFilterBtn) {
+        moveFilterIndicator(activeFilterBtn, true);
+      }
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () {
+          if (activeNavLink) moveNavIndicator(activeNavLink, true);
+          if (activeFilterBtn) moveFilterIndicator(activeFilterBtn, true);
+        });
+      }
+
+      window.addEventListener('resize', function () {
+        if (activeFilterBtn) {
+          moveFilterIndicator(activeFilterBtn, true);
+        }
+      }, { passive: true });
 
       filterButtons.forEach(function (button) {
         button.addEventListener('click', function () {
@@ -3016,9 +3942,19 @@
             btn.setAttribute('aria-pressed', String(btn === button));
           });
 
+          moveFilterIndicator(button, false);
+
+          var visibleIndex = 0;
           projectItems.forEach(function (item) {
             var category = item.getAttribute('data-category');
-            item.hidden = !(filter === 'todos' || category === filter);
+            var show = filter === 'todos' || category === filter;
+            item.hidden = !show;
+            item.classList.remove('is-filter-enter');
+            if (show && !prefersReducedMotion) {
+              item.style.setProperty('--fi', String(visibleIndex++));
+              void item.offsetWidth;
+              item.classList.add('is-filter-enter');
+            }
           });
 
           if (showcaseList) {
@@ -3104,9 +4040,11 @@
           function showSuccess() {
             feedback.textContent = 'Correo copiado al portapapeles.';
             copyBtn.textContent = 'Copiado';
+            copyBtn.classList.add('is-copied');
             window.setTimeout(function () {
               feedback.textContent = '';
               copyBtn.textContent = 'Copiar';
+              copyBtn.classList.remove('is-copied');
             }, 2500);
           }
 
